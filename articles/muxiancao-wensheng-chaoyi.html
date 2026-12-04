@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>母线槽温升异常排查怎么做？红外测温与热点处置 - 母线槽.cn</title>
+<meta name="description" content="母线槽温升异常排查怎么做？本文按红外测温定位、热点分类（接头/弯头/插接箱）、处置步骤（复紧/清洁/更换）、复测验证四步拆解，附排查记录对照表，帮运维团队快速定位并消除过热风险。">
+<meta name="keywords" content="母线槽温升异常排查,母线槽温度过高,母线槽接头过热,母线槽红外测温定位,母线槽温升异常处理,母线槽局部热点排查">
+<link rel="canonical" href="https://xn--ubwp2bz56a.cn/articles/muxiancao-wensheng-chaoyi.html">
+<meta property="og:type" content="article" />
+<meta property="og:title" content="母线槽温升异常排查怎么做？红外测温与热点处置" />
+<meta property="og:description" content="母线槽温升异常排查怎么做？本文按红外测温定位、热点分类（接头/弯头/插接箱）、处置步骤（复紧/清洁/更换）、复测验证四步拆解，附排查记录对照表，帮运维团队快速定位并消除过热风险。" />
+<meta property="og:url" content="https://xn--ubwp2bz56a.cn/articles/muxiancao-wensheng-chaoyi.html" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B2540'/%3E%3Cpath d='M16 20h32v6H16zM16 32h32v6H16zM16 44h32v6H16z' fill='%23E87A1F'/%3E%3Ccircle cx='12' cy='23' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='52' cy='23' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='12' cy='35' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='52' cy='35' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='12' cy='47' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='52' cy='47' r='3' fill='%23F2B25C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap">
+<style>
+:root{--ink:#0B2540;--navy:#123A5E;--steel:#EAF0F6;--line:#D6DFE9;--paper:#FFFFFF;--accent:#E87A1F;--text:#23303F;--muted:#5B6B7C}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--text);background:var(--paper);line-height:1.85;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.site-header{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;max-width:1120px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.15rem;letter-spacing:.5px}
+.brand svg{width:30px;height:30px}.brand .cn{color:#F2B25C;font-weight:700}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{padding:8px 12px;border-radius:8px;font-size:.95rem;color:#E8EEF6}
+.nav a:hover{background:rgba(255,255,255,.12)}
+.nav a.on{background:rgba(232,122,31,.18);color:#F7B06A}
+.nav .cta{background:var(--accent);color:#fff;font-weight:700}
+.nav .cta:hover{background:#D16A15}
+.article-wrap{max-width:820px;margin:0 auto;padding:40px 20px 60px}
+.crumb{font-size:.85rem;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--accent)}
+.article-wrap h1{font-size:1.85rem;color:var(--ink);font-weight:900;line-height:1.4;margin-bottom:14px}
+@media(min-width:860px){.article-wrap h1{font-size:2.2rem}}
+.meta-line{color:var(--muted);font-size:.85rem;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:26px}
+.article-wrap h2{font-size:1.3rem;color:var(--navy);font-weight:900;margin:34px 0 14px;padding-left:12px;border-left:4px solid var(--accent)}
+.article-wrap h3{font-size:1.1rem;color:var(--ink);font-weight:700;margin:20px 0 10px}
+.article-wrap p{margin-bottom:14px}
+.article-wrap ul{margin:0 0 16px 0;padding-left:0;list-style:none}
+.article-wrap li{position:relative;padding:5px 0 5px 26px;margin-bottom:4px}
+.article-wrap li::before{content:"";position:absolute;left:2px;top:14px;width:14px;height:14px;border-radius:4px;background:#FBE9D8}
+.article-wrap ol{margin:0 0 16px 0;padding-left:22px}
+.article-wrap ol li{position:static;padding:0;margin-bottom:6px;list-style:decimal}
+.article-wrap strong{color:var(--ink)}
+.article-wrap .qa{background:#F7FAFD;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.article-wrap .qa b{display:block;color:var(--ink);margin-bottom:6px}
+.article-wrap .refs{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);margin-top:36px;padding-top:16px}
+.article-wrap .refs a{color:var(--navy);word-break:break-all}
+.cta-box{margin-top:40px;background:linear-gradient(140deg,#0B2540,#123A5E);color:#fff;border-radius:14px;padding:26px 24px;text-align:center}
+.cta-box h2{font-size:1.25rem;font-weight:900;border-left:0;padding-left:0;margin:0 0 10px}
+.cta-box .cta-title{font-size:1.25rem;font-weight:900;margin:0 0 10px}
+.cta-box p{color:#BFD2E6;font-size:.93rem;margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:700;font-size:.98rem;background:var(--accent);color:#fff}
+.btn:hover{background:#D16A15}
+.table-wrap{overflow-x:auto;margin:20px 0}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left}
+th{background:var(--steel);font-weight:700;color:var(--ink)}
+tr:nth-child(even){background:#FAFCFD}
+.key-points{background:#F7FAFD;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:16px 20px;margin:0 0 28px 0}
+.key-points strong{display:block;font-size:.95rem;margin-bottom:8px}
+.key-points ul{margin:0;padding-left:20px}
+.key-points li{list-style:disc;padding:3px 0}
+.inline-cta{background:linear-gradient(135deg,#FFF4E6,#FFF8F0);border:1px solid #F0D9B8;border-radius:10px;padding:14px 18px;margin:20px 0}
+.inline-cta p{margin:0 0 8px;font-size:.95rem}
+.inline-cta a{font-weight:700;color:var(--accent)}
+.site-footer{background:var(--ink);color:#9DB2C8;font-size:.88rem}
+.footer-inner{max-width:1120px;margin:0 auto;padding:36px 20px;display:grid;grid-template-columns:1fr;gap:22px}
+@media(min-width:760px){.footer-inner{grid-template-columns:1.4fr 1fr 1fr}}
+.footer-inner h4{color:#fff;font-size:.95rem;margin-bottom:10px;font-weight:700}
+.footer-inner a{display:block;color:#9DB2C8;padding:3px 0}
+.footer-inner a:hover{color:#F7A25C}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding:16px 20px;text-align:center;color:#71879C}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#16304F"/><path d="M16 20h32v6H16zM16 32h32v6H16zM16 44h32v6H16z" fill="#E87A1F"/><circle cx="12" cy="23" r="3" fill="#F2B25C"/><circle cx="52" cy="23" r="3" fill="#F2B25C"/><circle cx="12" cy="35" r="3" fill="#F2B25C"/><circle cx="52" cy="35" r="3" fill="#F2B25C"/><circle cx="12" cy="47" r="3" fill="#F2B25C"/><circle cx="52" cy="47" r="3" fill="#F2B25C"/></svg>
+      <span>母线槽<span class="cn">.cn</span></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="../index.html">首页</a>
+      <a href="../huangye.html">企业黄页</a>
+      <a href="行业文章.html" class="on">行业文章</a>
+      <a class="cta" href="../huangye.html#apply">免费入驻</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">  <nav class="crumb"><a href="../index.html">首页</a> / <a href="行业文章.html">行业文章</a> / 技术专题</nav>
+<h1>母线槽温升异常排查怎么做？红外测温与热点处置</h1>
+  <div class="meta-line">母线槽.cn 行业指南 · 2026 年发布 · 阅读约 13 分钟</div>
+
+  <p>红外热像仪扫过母线槽，某一接头比相邻段热了一大截——温升异常往往是接头虚接的前兆，早发现就能避免非计划停机。母线槽温升异常排查，是一套「先定位、再分类、后处置、必复核」的现场实操流程，不是查故障树、也不是对标准限值，更不是事后抢修。本文把四步拆开讲清：红外怎么测、热点怎么判、接头/弯头/插接箱各自的处置动作、复测怎么验证。文中 85℃、70K 等温升阈值是厂商宣称或工程惯例口径，判定一律以项目技术文件与产品说明书为准，本文不写死具体数值。</p>
+
+  <div class="key-points"><strong>关键要点</strong><ul>
+    <li>母线槽温升异常排查走四步：红外测温定位 → 热点分类（接头/弯头/插接箱）→ 分类处置（复紧/清洁/更换）→ 复测验证，缺一不可。</li>
+    <li>排查对象是「局部热点」而非整体温升：整体偏高多为负载或环境因素，局部尖峰才是接触不良的前兆。</li>
+    <li>本篇是动态现场排查，与「发热原因」（成因故障树）、「温升标准」（限值判定）、「抢修」（故障后抢修）是分工关系，不重复。</li>
+    <li>红外测温温差判读、热点分级只给方法框架；85℃/70K 等阈值属厂商宣称/工程惯例，以项目技术文件为准。</li>
+    <li>处置后必须复测验证并归档，与「维护检修策略」的周期性复核衔接，把一次排查变成长效管理。</li>
+  </ul></div>
+
+  <h2>温升异常排查与既有篇的分工</h2>
+  <p>先把边界划清，避免四篇互相踩。温升相关有四个专题，各管一段，本篇是其中的「现场动态排查」。</p>
+  <h3>与「母线槽发热原因」篇的边界（成因分析 → 现场排查）</h3>
+  <p><a href="母线槽发热原因.html">母线槽发热原因</a>回答「为什么会热」，是一张故障树：接头、导体、环境、谐波、安装五大成因各自展开。它停在「分析」。本篇接过「分析」之后的现场动作：热像仪怎么扫、哪个点算异常、异常了怎么动手。两篇是「知其所以然 → 现场怎么办」的关系。</p>
+  <h3>与「母线槽温升标准」篇的边界（限值判定 → 异常处置）</h3>
+  <p><a href="母线槽温升标准.html">母线槽温升标准</a>回答「温升到多少算超标」，是限值与判据的静态对照。本篇回答「判出异常之后现场怎么处置」。标准篇给尺子，本篇给动作。注意：市面流传的 85℃、70K 等限值口径不一，属厂商宣称/工程惯例，判定以项目技术文件为准，本篇不写死数值。</p>
+  <h3>与「母线槽抢修」篇的边界（故障后抢修 → 预防性排查）</h3>
+  <p><a href="muxiancao-qiangxiu.html">母线槽抢修</a>是故障已经发生、要快速恢复供电的应急动作；本篇是「还没坏、热点刚露头」的预防性排查，目标是在故障前把隐患消掉。预防排查发现需要动结构或换件、且必须停电处置时，处置动作按抢修篇的流程与安全规程执行，本篇只负责「发现与定位」这一环。</p>
+
+  <h2>红外测温定位方法</h2>
+  <p>定位靠红外热像仪，但测得准的前提是准备到位、部位找对、判读有章法。</p>
+  <div class="table-wrap"><table>
+    <caption>红外测温排查记录表（框架示例，温差判读与热点分级以项目技术文件为准）</caption>
+    <thead><tr><th scope="col">测点位置</th><th scope="col">温度读数</th><th scope="col">温差判定（对相邻/同工况）</th><th scope="col">热点分级</th><th scope="col">处置建议</th></tr></thead>
+    <tbody>
+      <tr><td>接头/连接器</td><td>记录实测值</td><td>高于相邻段即重点关注</td><td>按温差幅度分级</td><td>复紧/清洁/更换</td></tr>
+      <tr><td>弯头</td><td>记录实测值</td><td>与直行段对比</td><td>按温差幅度分级</td><td>查内部接触</td></tr>
+      <tr><td>插接箱触头</td><td>记录实测值</td><td>与箱内各极对比</td><td>按温差幅度分级</td><td>触头处理/更换</td></tr>
+      <tr><td>外壳/整体段</td><td>记录实测值</td><td>整体偏高看环境/负载</td><td>整体 vs 局部区分</td><td>环境改善/降负载</td></tr>
+    </tbody>
+  </table></div>
+  <p style="font-size:.86rem;color:var(--muted)">注：温差判读与热点分级只给框架，分级阈值（如 85℃、70K）为厂商宣称/工程惯例口径，须以项目技术文件与产品说明书为准，本文不写死数值。测温涉及带电设备，按现场安全规程执行。</p>
+  <h3>测温前的准备与安全措施</h3>
+  <p>测前三件事：热像仪按目标温区标定、选好测距与发射率；确认母线带正常负载（空载测不出真实接触温升）；做好带电设备测温的安全距离与监护。热像仪参数设置不对，读数全失真——发射率设错是最常见的坑。测温作业安全按现场规程执行，本篇只讲方法。</p>
+  <h3>重点部位识别（接头/弯头/插接箱/外壳）</h3>
+  <p>热点九成藏在四个地方：接头/连接器（虚接）、弯头（内部接触差、应力大）、插接箱触头（插拔磨损）、外壳（涡流与环境）。扫一遍重点打这几个点，别均匀铺——均匀测既慢又抓不到尖峰。典型场景示意：某栋楼母线排查，热像仪在常规段读数平稳，一到一个连接器处突然冒出一个明显尖峰，正是它后续温升异常的前兆。</p>
+  <h3>温差判读与热点分级</h3>
+  <p>判读看「相对值」不看「绝对值」：同样一个读数，放在高温环境里可能正常，放在冷环境里就异常。核心是测点与其相邻段、同工况对照的温差。温差的分级阈值各家口径不一，属工程惯例，须以项目技术文件为准，本文不写死「超过多少算几级」。判读记录进上表，留痕可追溯。</p>
+
+  <h2>接头过热排查与处置</h2>
+  <p>接头是温升异常的头号高发点。处置分「复紧」「清洁」「更换」三档，按接触状态递进。</p>
+  <h3>螺栓预紧力不足的处理</h3>
+  <p>虚接的头号原因是预紧力不足或松动。处置是按厂家力矩要求复紧连接器螺栓，复紧后复测温升。注意：力矩要按产品要求，不是越紧越好——过紧会压伤镀层、过松则接触不良。复紧动作涉及停电与强电，按现场工作票与安全规程执行，本篇只给排查思路。</p>
+  <h3>接触面氧化/镀层磨损的处理</h3>
+  <p>接头接触面氧化、镀层磨损会让接触电阻升高，复紧解决不了。处置是清洁接触面、按规范补导电膏/抗氧化剂；磨损严重、清洁无效的，更换连接器或插接部件。导电膏、抗氧化剂的使用时机与用量以厂家工艺为准。</p>
+  <h3>导电膏与抗氧化剂的使用时机</h3>
+  <p>导电膏降低接触电阻、抗氧化剂延缓接触面氧化，是接头处置的常用辅助。使用时机：新安装、检修重新连接、温升偏高但结构完好的接头。用量与工艺按厂家说明，过量反而影响接触。导电膏不治本——接触面已严重烧蚀的，必须更换，别指望膏体救回来。</p>
+
+  <h2>弯头与插接箱热点排查</h2>
+  <p>弯头和插接箱是接头之外另两个高发点，各有识别特征。</p>
+  <h3>弯头内部接触的排查要点</h3>
+  <p>弯头内部接触面在结构转角处，应力集中、易微动磨损，是热点高发区。排查要点：热像仪重点扫弯头内外弧、看弯头两端接头温差；内部接触不良往往表现为「弯头局部尖峰、相邻段平稳」。弯头的结构与接触形式以厂家产品为准，本篇讲识别与处置思路，弯头选型见<a href="母线槽选型.html">母线槽选型</a>。</p>
+  <h3>插接箱触头接触不良的识别</h3>
+  <p>插接箱靠触头插拔取电，插拔磨损、触头弹簧疲劳会让接触电阻上升。识别方法：测插接箱各极触头温差，某极明显高于其余极即该触头接触不良；处置是清洁触头、检查弹簧压力，磨损严重的更换触头或插接箱。插接箱相关，可结合<a href="muxiancao-xiebo-zhongxingxian.html">谐波环境下母线槽中性线截面</a>等专题了解插接取电的截面与谐波关系。</p>
+  <h3>局部过热与整体温升的区分</h3>
+  <p>这一步决定处置方向：局部尖峰指向接触不良（接头/弯头/插接箱），整体偏高指向负载偏大、环境散热差或谐波附加损耗。典型场景示意：某段母线整段读数都偏高、各接头无尖峰，排查下来是环境闷、散热差加上谐波附加损耗——处置该改善环境与谐波，而不是去复紧接头。区分清楚，才不乱动手。</p>
+
+  <h2>环境因素与散热条件改善</h2>
+  <p>排除接触问题后，温升异常往往还有环境和敷设原因，要一起查。</p>
+  <h3>通风不良与积尘的处置</h3>
+  <p>封闭、闷、积尘的环境散热差，会抬升整体温升。处置是改善通风、清灰、留出散热空间。这类处置不涉强电，可直接做，做完复测确认。</p>
+  <h3>多排并列敷设的热叠加效应</h3>
+  <p>多根母线槽并列紧靠，彼此发热叠加、互相抬温，实际载流能力低于单根标称。这是并列敷设的典型坑，处置思路是拉开间距、按降容系数核算载流。降容怎么算，见<a href="muxiancao-zailiangliangxiu.html">母线槽载流量修正系数</a>；负载率与降容的管理见<a href="muxiancao-fuzailv.html">母线槽负载率与降容</a>。</p>
+  <h3>谐波导致的额外发热（批内衔接）</h3>
+  <p>重谐波工况下，集肤效应、邻近效应与外壳涡流损耗会让温升系统性偏高，这不是「某个接头坏了」，而是负荷结构问题。若排查中反复发现整体温升偏高、接头无尖峰，要回头核谐波含量，走谐波治理。谐波分级与治理方案，见<a href="muxiancao-harmonic-governance.html">母线槽谐波治理</a>。</p>
+
+  <h2>复测验证与记录归档</h2>
+  <p>处置完不复测，等于没做。复测与归档是排查闭环的最后两环。</p>
+  <h3>处置后的复测方法与判定标准</h3>
+  <p>复紧/清洁/更换后，带正常负载复测同一测点，确认温升回落、温差消除才算处置有效。判定标准以项目技术文件为准，不能凭「看着凉了」放行。复测数据与原排查记录对照，留痕可追溯。涉及停电处置的，先按安全规程执行，再复测。</p>
+  <h3>排查记录与检修台账</h3>
+  <p>每次排查把测点、读数、温差、分级、处置动作、复测结果记进检修台账。台账的价值在趋势：同一接头反复温升偏高，说明处置不彻底或结构要换，不能每次只「复紧一下」了事。</p>
+  <h3>与「母线槽维护检修策略」篇的衔接（批内）</h3>
+  <p>单次排查是事件驱动的；把排查动作纳入周期计划、配状态监测做预测性维护，是体系化的事。那篇管「多久测一次、异常后怎么办、怎么建台账」的体系，本篇管「一次怎么排查到位」。两者衔接见<a href="muxiancao-weihu-jianxiu.html">母线槽维护检修策略</a>。</p>
+
+  <h2>常见问题（FAQ）</h2>
+  <div class="qa"><b>Q1：母线槽温升异常怎么排查？</b><p>四步：红外测温定位重点部位（接头/弯头/插接箱/外壳）→ 按温差判读分级热点 → 分类处置（复紧/清洁/更换，或环境改善/降负载/谐波治理）→ 复测验证并归档。关键是区分「局部尖峰」（接触不良）和「整体偏高」（负载/环境/谐波），别乱动手。</p></div>
+  <div class="qa"><b>Q2：红外测温要注意什么？</b><p>测前按目标温区标定热像仪、设对发射率，带正常负载测，做好带电设备测温安全距离与监护。判读看相对值（与相邻段/同工况的温差）而非绝对值。分级阈值为厂商宣称/工程惯例，以项目技术文件为准。</p></div>
+  <div class="qa"><b>Q3：接头过热怎么处理？</b><p>按接触状态递进：预紧力不足先按厂家力矩复紧；接触面氧化/镀层磨损则清洁、补导电膏或抗氧化剂；磨损烧蚀严重的更换连接器或插接部件。处置后带载复测确认温升回落，涉及停电按工作票执行。</p></div>
+  <div class="qa"><b>Q4：弯头和插接箱热点怎么区别对待？</b><p>弯头热点多在内部接触面（应力集中、微动磨损），热像仪重点扫弯头内外弧与两端接头；插接箱热点在触头（插拔磨损、弹簧疲劳），测各极触头温差、某极偏高即该触头不良。都先看是局部尖峰还是整体偏高，再决定复紧、清洁还是更换。</p></div>
+  <div class="qa"><b>Q5：处置后要复测吗？</b><p>必须。处置完带正常负载复测同一测点，确认温升回落、温差消除才有效，不能凭「看着凉了」放行。复测数据与原排查记录对照归档，同一接头反复偏高的要升级处置（结构更换），并纳入维护检修策略的周期复核。</p></div>
+
+  <div class="cta-box">
+    <p class="cta-title">温升排查要落地，找有红外测温与抢修能力的厂家</p>
+    <p>母线槽温升异常排查的价值，在于厂家能否提供接头力矩、导电工艺与热点处置的技术支撑。浏览本站企业黄页，筛选有红外测温、接头处理与预防性维护能力的母线槽厂家，也可免费入驻让运维团队与总包直接找到你。</p>
+    <a class="btn" href="../huangye.html#apply">进入企业黄页 / 免费入驻</a>
+  </div>
+
+  <div class="refs">
+    <strong>参考资料：</strong><br>
+    <a href="https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C09C8DDFAD467798FAAE736B9E97CEB1" target="_blank" rel="noopener">GB/T 7251.6-2015《低压成套开关设备和控制设备 第 6 部分：母线干线系统（母线槽）》全文（国家标准全文公开系统）</a><br>
+    <a href="https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DDC142C7F26B5CA1AB759DAA1855E0F2" target="_blank" rel="noopener">GB/T 7251.1-2023《低压成套开关设备和控制设备 第 1 部分：总则》全文（国家标准全文公开系统）</a><br>
+    <a href="https://www.mohurd.gov.cn/gongkai/fdzdgknr/bzgg/index.html" target="_blank" rel="noopener">工程建设国家标准发布公告（住房和城乡建设部官网）</a>
+  </div></main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>母线槽.cn</h3>
+      <p>专注母线槽行业的免费企业黄页平台，覆盖空气型、密集型、耐火、防水防潮、智能、照明母线槽的生产、经销、工程与设计咨询企业。</p>
+    </div>
+    <div>
+      <h3>站点导航</h3>
+      <a href="../index.html">首页</a>
+      <a href="../huangye.html">企业黄页</a>
+      <a href="../articles/母线槽是什么.html">母线槽百科</a>
+      <a href="../articles/母线槽厂家怎么选.html">厂家采购指南</a>
+      <a href="../articles/密集型母线槽规格型号.html">规格型号</a>
+      <a href="../articles/母线槽怎么安装.html">安装施工</a>
+    </div>
+    <div>
+      <h3>合作推广</h3>
+      <a href="https://172.lot-ml.com/ProductEn/Index/04a04744e3c8d9a6" target="_blank" rel="noopener">母线产品国际站 · 合作推广</a>
+      <a href="https://400.xn--fiqs8s/" target="_blank" rel="noopener">400.中国</a>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 母线槽.cn · 免费企业黄页 · 收录数据由管理员审核后自动同步</div>
+</footer>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "母线槽温升异常排查怎么做？红外测温与热点处置",
+  "description": "母线槽温升异常排查怎么做？本文按红外测温定位、热点分类（接头/弯头/插接箱）、处置步骤（复紧/清洁/更换）、复测验证四步拆解，附排查记录对照表，帮运维团队快速定位并消除过热风险。",
+  "inLanguage": "zh-CN",
+  "author": {
+    "@type": "Organization",
+    "name": "母线槽.cn"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "母线槽.cn"
+  },
+  "datePublished": "2026-12-05",
+  "mainEntityOfPage": "https://xn--ubwp2bz56a.cn/articles/muxiancao-wensheng-chaoyi.html",
+  "about": [
+    "母线槽温升异常排查",
+    "母线槽温度过高",
+    "母线槽接头过热",
+    "母线槽红外测温定位",
+    "母线槽温升异常处理",
+    "母线槽局部热点排查"
+  ]
+}
+</script>
+</body>
+</html>
