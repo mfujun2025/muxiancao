@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>母线槽扩容改造怎么做？加分支、增容与延长线路 - 母线槽.cn</title>
+<meta name="description" content="已投产项目要加分支、增容或延长线路，母线槽改造比电缆灵活得多。讲清改造前的三项核算、新老混接的坑与停电窗口安排。">
+<meta name="keywords" content="母线槽扩容,母线槽改造,母线槽增容,母线槽加插接箱,母线槽延长">
+<link rel="canonical" href="https://xn--ubwp2bz56a.cn/articles/muxiancao-kuorong-gaizao.html">
+<meta property="og:type" content="article" />
+<meta property="og:title" content="母线槽扩容改造怎么做？加分支、增容与延长线路" />
+<meta property="og:description" content="已投产项目要加分支、增容或延长线路，母线槽改造比电缆灵活得多。讲清改造前的三项核算、新老混接的坑与停电窗口安排。" />
+<meta property="og:url" content="https://xn--ubwp2bz56a.cn/articles/muxiancao-kuorong-gaizao.html" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B2540'/%3E%3Cpath d='M16 20h32v6H16zM16 32h32v6H16zM16 44h32v6H16z' fill='%23E87A1F'/%3E%3Ccircle cx='12' cy='23' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='52' cy='23' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='12' cy='35' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='52' cy='35' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='12' cy='47' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='52' cy='47' r='3' fill='%23F2B25C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap">
+<style>
+:root{--ink:#0B2540;--navy:#123A5E;--steel:#EAF0F6;--line:#D6DFE9;--paper:#FFFFFF;--accent:#E87A1F;--text:#23303F;--muted:#5B6B7C}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--text);background:var(--paper);line-height:1.85;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.site-header{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;max-width:1120px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.15rem;letter-spacing:.5px}
+.brand svg{width:30px;height:30px}.brand .cn{color:#F2B25C;font-weight:700}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{padding:8px 12px;border-radius:8px;font-size:.95rem;color:#E8EEF6}
+.nav a:hover{background:rgba(255,255,255,.12)}
+.nav a.on{background:rgba(232,122,31,.18);color:#F7B06A}
+.nav .cta{background:var(--accent);color:#fff;font-weight:700}
+.nav .cta:hover{background:#D16A15}
+.article-wrap{max-width:820px;margin:0 auto;padding:40px 20px 60px}
+.crumb{font-size:.85rem;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--accent)}
+.article-wrap h1{font-size:1.85rem;color:var(--ink);font-weight:900;line-height:1.4;margin-bottom:14px}
+@media(min-width:860px){.article-wrap h1{font-size:2.2rem}}
+.meta-line{color:var(--muted);font-size:.85rem;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:26px}
+.article-wrap h2{font-size:1.3rem;color:var(--navy);font-weight:900;margin:34px 0 14px;padding-left:12px;border-left:4px solid var(--accent)}
+.article-wrap h3{font-size:1.1rem;color:var(--ink);font-weight:700;margin:20px 0 10px}
+.article-wrap p{margin-bottom:14px}
+.article-wrap ul{margin:0 0 16px 0;padding-left:0;list-style:none}
+.article-wrap li{position:relative;padding:5px 0 5px 26px;margin-bottom:4px}
+.article-wrap li::before{content:"";position:absolute;left:2px;top:14px;width:14px;height:14px;border-radius:4px;background:#FBE9D8}
+.article-wrap ol{margin:0 0 16px 0;padding-left:22px}
+.article-wrap ol li{position:static;padding:0;margin-bottom:6px;list-style:decimal}
+.article-wrap strong{color:var(--ink)}
+.article-wrap .qa{background:#F7FAFD;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.article-wrap .qa b{display:block;color:var(--ink);margin-bottom:6px}
+.article-wrap .refs{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);margin-top:36px;padding-top:16px}
+.article-wrap .refs a{color:var(--navy);word-break:break-all}
+.cta-box{margin-top:40px;background:linear-gradient(140deg,#0B2540,#123A5E);color:#fff;border-radius:14px;padding:26px 24px;text-align:center}
+.cta-box h2{font-size:1.25rem;font-weight:900;border-left:0;padding-left:0;margin:0 0 10px}
+.cta-box .cta-title{font-size:1.25rem;font-weight:900;margin:0 0 10px}
+.cta-box p{color:#BFD2E6;font-size:.93rem;margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:700;font-size:.98rem;background:var(--accent);color:#fff}
+.btn:hover{background:#D16A15}
+.table-wrap{overflow-x:auto;margin:20px 0}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left}
+th{background:var(--steel);font-weight:700;color:var(--ink)}
+tr:nth-child(even){background:#FAFCFD}
+.key-points{background:#F7FAFD;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:16px 20px;margin:0 0 28px 0}
+.key-points strong{display:block;font-size:.95rem;margin-bottom:8px}
+.key-points ul{margin:0;padding-left:20px}
+.key-points li{list-style:disc;padding:3px 0}
+.inline-cta{background:linear-gradient(135deg,#FFF4E6,#FFF8F0);border:1px solid #F0D9B8;border-radius:10px;padding:14px 18px;margin:20px 0}
+.inline-cta p{margin:0 0 8px;font-size:.95rem}
+.inline-cta a{font-weight:700;color:var(--accent)}
+.site-footer{background:var(--ink);color:#9DB2C8;font-size:.88rem}
+.footer-inner{max-width:1120px;margin:0 auto;padding:36px 20px;display:grid;grid-template-columns:1fr;gap:22px}
+@media(min-width:760px){.footer-inner{grid-template-columns:1.4fr 1fr 1fr}}
+.footer-inner h3{color:#fff;font-size:.95rem;margin-bottom:10px;font-weight:700}
+.footer-inner a{display:block;color:#9DB2C8;padding:3px 0}
+.footer-inner a:hover{color:#F7A25C}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding:16px 20px;text-align:center;color:#71879C}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#16304F"/><path d="M16 20h32v6H16zM16 32h32v6H16zM16 44h32v6H16z" fill="#E87A1F"/><circle cx="12" cy="23" r="3" fill="#F2B25C"/><circle cx="52" cy="23" r="3" fill="#F2B25C"/><circle cx="12" cy="35" r="3" fill="#F2B25C"/><circle cx="52" cy="35" r="3" fill="#F2B25C"/><circle cx="12" cy="47" r="3" fill="#F2B25C"/><circle cx="52" cy="47" r="3" fill="#F2B25C"/></svg>
+      <span>母线槽<span class="cn">.cn</span></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="../index.html">首页</a>
+      <a href="../huangye.html">企业黄页</a>
+      <a href="行业文章.html" class="on">行业文章</a>
+      <a class="cta" href="../huangye.html#apply">免费入驻</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="crumb"><a href="../index.html">首页</a> / <a href="行业文章.html">行业文章</a> / 工程改造</nav>
+  <h1>母线槽扩容改造怎么做？加分支、增容与延长线路</h1>
+  <div class="meta-line">母线槽.cn 行业指南 · 2026 年发布 · 阅读约 8 分钟</div>
+
+  <p>厂房加产线、机房加机柜、楼层改业态，最后都会落到同一件事上：<strong>这条干线还带得动吗</strong>。母线槽相对电缆的最大优势就在这里——加分支不用重新拉一根线，但也正因为「能加」，很多人加之前不做核算，结果是把余量吃干净、温升顶到上限。</p>
+
+  <div class="key-points"><strong>关键要点</strong><ul>
+    <li>改造分三类：加分支（插接箱）、增容（换更大电流段）、延长线路（新增段）。三类的核算重点不同。</li>
+    <li>动手前必做三项核算：干线余量、保护配合、支架承载，缺一项都可能留下隐患。</li>
+    <li>新老段混接要看连接器兼容性：同品牌同系列的连接器才可靠，铜铝直接搭接会电化学腐蚀。</li>
+    <li>插接箱应在空载状态下插拔，带机械连锁的产品合闸位置无法插拔——这条既是安全要求也是规范要求。</li>
+    <li>改造后必须复测温升与绝缘，不能只做通电试验就交付。</li>
+  </ul></div>
+
+  <h2>先判断属于哪一类改造</h2>
+  <div class="table-wrap"><table>
+    <caption>三类母线槽改造的核算重点</caption>
+    <thead><tr><th scope="col">类型</th><th scope="col">典型场景</th><th scope="col">主要核算</th><th scope="col">风险点</th></tr></thead>
+    <tbody>
+      <tr><td>加分支</td><td>新增设备、加机柜、商铺改造</td><td>干线剩余载流、插接口数量与位置</td><td>分支集中导致局部过载</td></tr>
+      <tr><td>增容</td><td>产线扩产、负荷翻倍</td><td>整段换大电流、上级开关与短路容量</td><td>只换母线不换保护</td></tr>
+      <tr><td>延长</td><td>厂房扩建、新增楼层</td><td>末端电压降、短路电流下降、支架承载</td><td>末端保护灵敏度不足</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>改造前的三项核算</h2>
+  <h3>干线余量</h3>
+  <p>先算现有实际负荷（不是铭牌功率总和，要用需用系数或实测电流），再看干线额定电流还剩多少。经验上留 20% 以上余量比较稳妥；如果实测温升已接近上限，说明余量已被吃掉，此时加分支就是加压。</p>
+  <h3>保护配合</h3>
+  <p>加分支要核算上级开关的整定值与选择性：新分支的故障不应让上级总开关跳闸。增容则要核对上级开关额定电流、分断能力是否匹配新的短路电流水平。只换母线不换保护，是改造事故里最常见的一类。</p>
+  <h3>支架承载</h3>
+  <p>新增段与新增插接箱都会增加荷载。原有支架按老路由设计，新增段若跨距更大，必须补支架；竖井段增加重量还要复核弹簧支承器的承载。</p>
+
+  <h2>新老段混接的四个坑</h2>
+  <ul>
+    <li><strong>连接器不兼容</strong>：不同品牌、不同代际的母线槽连接器结构不同，硬拼会出现接触面压力不足，运行一段时间就发热；</li>
+    <li><strong>铜铝直接搭接</strong>：铜与铝接触在有水分时形成电偶腐蚀，接触电阻上升，必须用过渡板或铜铝过渡接头；</li>
+    <li><strong>镀层与清洁度</strong>：旧段接触面氧化层没处理就对接，等于埋了一个发热点；</li>
+    <li><strong>外壳与防护等级不一致</strong>：新段 IP54、旧段 IP40，接缝处就是进水通道。</li>
+  </ul>
+
+  <h2>停电窗口怎么排</h2>
+  <ul>
+    <li><strong>能空载就不带载</strong>：插接箱加装与更换应在空载下进行，插接箱带机械连锁的产品，合闸状态根本插不进去；</li>
+    <li><strong>分段停电</strong>：只停需要改的那一段，其余段维持供电，前提是系统有分段开关与清晰的单线图；</li>
+    <li><strong>提前预制</strong>：新段长度现场实测后在工厂预制，现场只做组对，缩短停电时间；</li>
+    <li><strong>备用回路</strong>：关键负荷先倒闸到备用回路，再动母线。</li>
+  </ul>
+
+  <h2>改造后的验收</h2>
+  <ul>
+    <li>绝缘电阻分段测量，与改造前数据对比；</li>
+    <li>连接器按力矩要求紧固并做标记，抽检比例不低于 30%，重要接头全检；</li>
+    <li>带负荷运行 2–4 小时后红外测温，重点看新接头、新插接箱与新旧交界处；</li>
+    <li>更新单线图与竣工资料，标注新增段位置、插接口编号与保护整定值。</li>
+  </ul>
+  <p>与<a href="gongchang-peidian-gaizao.html">工厂配电改造中的母线槽</a>的分工：那篇讲整厂改造的方案设计，本篇讲「已有母线槽上加东西」的具体做法。与<a href="muxiancao-bianrongjie.html">母线槽变容节</a>的分工：降容过渡用变容节，本篇讲改造流程与核算。</p>
+
+  <h2>常见问题（FAQ）</h2>
+  <div class="qa"><b>Q1：母线槽能带电加插接箱吗？</b><p>不能。规范要求插接箱带机械连锁，实现合闸位置无法插拔；实际作业应先断开该回路、空载插拔。带电插拔是明确禁止的操作。</p></div>
+  <div class="qa"><b>Q2：不同厂家的母线槽能接在一起吗？</b><p>技术上困难、责任上不建议。连接器结构、导体排布、外壳尺寸都可能有差异，勉强对接的接触面无法保证；如必须衔接，应由厂家出过渡方案并明确责任。</p></div>
+  <div class="qa"><b>Q3：扩容一定要换整段母线吗？</b><p>不一定。若只是末端负荷增加，可用变容节把前段保留、后段换大；若全线负荷都超，才需要整段更换。判断依据是各段实际电流与热稳定。</p></div>
+
+  <div class="cta-box">
+    <p class="cta-title">要改造现有母线槽？找能做现场测绘的厂家</p>
+    <p>母线槽.cn 黄页收录母线槽生产与工程服务企业，可现场测绘、出改造段加工图并配套连接器，也可免费入驻承接改造项目。</p>
+    <a class="btn" href="../huangye.html#apply">进入企业黄页 / 免费入驻</a>
+  </div>
+
+  <div class="refs">
+    <strong>参考资料：</strong><br>
+    <a href="http://www.weboos.cn/assets/basicStandard/std_1388674.pdf" target="_blank" rel="noopener">T/CECS 170-2017《低压母线槽应用技术规程》（分接单元与安装要求）</a><br>
+    <a href="http://m.jianbiaoku.com/webarbs/book/152596/4431626.shtml" target="_blank" rel="noopener">GB 51348-2019《民用建筑电气设计标准》8.10 母线槽布线（建标库）</a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>母线槽.cn</h3>
+      <p>专注母线槽行业的免费企业黄页平台，覆盖空气型、密集型、耐火、防水防潮、智能、照明母线槽的生产、经销、工程与设计咨询企业。</p>
+    </div>
+    <div>
+      <h3>站点导航</h3>
+      <a href="../index.html">首页</a>
+      <a href="../huangye.html">企业黄页</a>
+      <a href="../articles/母线槽是什么.html">母线槽百科</a>
+      <a href="../articles/母线槽厂家怎么选.html">厂家采购指南</a>
+      <a href="../articles/密集型母线槽规格型号.html">规格型号</a>
+      <a href="../articles/母线槽怎么安装.html">安装施工</a>
+    </div>
+    <div>
+      <h3>合作推广</h3>
+      <a href="https://172.lot-ml.com/ProductEn/Index/04a04744e3c8d9a6" target="_blank" rel="noopener">母线产品国际站 · 合作推广</a>
+      <a href="https://400.xn--fiqs8s/" target="_blank" rel="noopener">400.中国</a>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 母线槽.cn · 免费企业黄页 · 收录数据由管理员审核后自动同步</div>
+</footer>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "母线槽扩容改造怎么做？加分支、增容与延长线路",
+  "description": "已投产项目要加分支、增容或延长线路，母线槽改造比电缆灵活得多。讲清改造前的三项核算、新老混接的坑与停电窗口安排。",
+  "inLanguage": "zh-CN",
+  "author": {"@type": "Organization", "name": "母线槽.cn"},
+  "publisher": {"@type": "Organization", "name": "母线槽.cn"},
+  "datePublished": "2026-12-11",
+  "mainEntityOfPage": "https://xn--ubwp2bz56a.cn/articles/muxiancao-kuorong-gaizao.html",
+  "about": ["母线槽扩容", "母线槽改造", "母线槽增容", "母线槽加插接箱", "母线槽延长"]
+}
+</script>
+</body>
+</html>
