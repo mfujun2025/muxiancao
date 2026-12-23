@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>插接箱断路器怎么配？整定、分断与选择性 - 母线槽.cn</title>
+<meta name="description" content="插接箱里的断路器选错，轻则越级跳闸，重则母线槽被烧。讲清额定电流、分断能力、脱扣整定三参数与上下级选择性配合。">
+<meta name="keywords" content="插接箱断路器,母线槽插接箱,插接箱整定,断路器选择性,母线槽分接单元">
+<link rel="canonical" href="https://xn--ubwp2bz56a.cn/articles/muxiancao-chajiexiang-duanluqi.html">
+<meta property="og:type" content="article" />
+<meta property="og:title" content="插接箱断路器怎么配？整定、分断与选择性" />
+<meta property="og:description" content="插接箱里的断路器选错，轻则越级跳闸，重则母线槽被烧。讲清额定电流、分断能力、脱扣整定三参数与上下级选择性配合。" />
+<meta property="og:url" content="https://xn--ubwp2bz56a.cn/articles/muxiancao-chajiexiang-duanluqi.html" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B2540'/%3E%3Cpath d='M16 20h32v6H16zM16 32h32v6H16zM16 44h32v6H16z' fill='%23E87A1F'/%3E%3Ccircle cx='12' cy='23' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='52' cy='23' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='12' cy='35' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='52' cy='35' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='12' cy='47' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='52' cy='47' r='3' fill='%23F2B25C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap">
+<style>
+:root{--ink:#0B2540;--navy:#123A5E;--steel:#EAF0F6;--line:#D6DFE9;--paper:#FFFFFF;--accent:#E87A1F;--text:#23303F;--muted:#5B6B7C}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--text);background:var(--paper);line-height:1.85;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.site-header{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;max-width:1120px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.15rem;letter-spacing:.5px}
+.brand svg{width:30px;height:30px}.brand .cn{color:#F2B25C;font-weight:700}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{padding:8px 12px;border-radius:8px;font-size:.95rem;color:#E8EEF6}
+.nav a:hover{background:rgba(255,255,255,.12)}
+.nav a.on{background:rgba(232,122,31,.18);color:#F7B06A}
+.nav .cta{background:var(--accent);color:#fff;font-weight:700}
+.nav .cta:hover{background:#D16A15}
+.article-wrap{max-width:820px;margin:0 auto;padding:40px 20px 60px}
+.crumb{font-size:.85rem;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--accent)}
+.article-wrap h1{font-size:1.85rem;color:var(--ink);font-weight:900;line-height:1.4;margin-bottom:14px}
+@media(min-width:860px){.article-wrap h1{font-size:2.2rem}}
+.meta-line{color:var(--muted);font-size:.85rem;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:26px}
+.article-wrap h2{font-size:1.3rem;color:var(--navy);font-weight:900;margin:34px 0 14px;padding-left:12px;border-left:4px solid var(--accent)}
+.article-wrap h3{font-size:1.1rem;color:var(--ink);font-weight:700;margin:20px 0 10px}
+.article-wrap p{margin-bottom:14px}
+.article-wrap ul{margin:0 0 16px 0;padding-left:0;list-style:none}
+.article-wrap li{position:relative;padding:5px 0 5px 26px;margin-bottom:4px}
+.article-wrap li::before{content:"";position:absolute;left:2px;top:14px;width:14px;height:14px;border-radius:4px;background:#FBE9D8}
+.article-wrap ol{margin:0 0 16px 0;padding-left:22px}
+.article-wrap ol li{position:static;padding:0;margin-bottom:6px;list-style:decimal}
+.article-wrap strong{color:var(--ink)}
+.article-wrap .qa{background:#F7FAFD;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.article-wrap .qa b{display:block;color:var(--ink);margin-bottom:6px}
+.article-wrap .refs{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);margin-top:36px;padding-top:16px}
+.article-wrap .refs a{color:var(--navy);word-break:break-all}
+.cta-box{margin-top:40px;background:linear-gradient(140deg,#0B2540,#123A5E);color:#fff;border-radius:14px;padding:26px 24px;text-align:center}
+.cta-box h2{font-size:1.25rem;font-weight:900;border-left:0;padding-left:0;margin:0 0 10px}
+.cta-box .cta-title{font-size:1.25rem;font-weight:900;margin:0 0 10px}
+.cta-box p{color:#BFD2E6;font-size:.93rem;margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:700;font-size:.98rem;background:var(--accent);color:#fff}
+.btn:hover{background:#D16A15}
+.table-wrap{overflow-x:auto;margin:20px 0}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left}
+th{background:var(--steel);font-weight:700;color:var(--ink)}
+tr:nth-child(even){background:#FAFCFD}
+.key-points{background:#F7FAFD;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:16px 20px;margin:0 0 28px 0}
+.key-points strong{display:block;font-size:.95rem;margin-bottom:8px}
+.key-points ul{margin:0;padding-left:20px}
+.key-points li{list-style:disc;padding:3px 0}
+.inline-cta{background:linear-gradient(135deg,#FFF4E6,#FFF8F0);border:1px solid #F0D9B8;border-radius:10px;padding:14px 18px;margin:20px 0}
+.inline-cta p{margin:0 0 8px;font-size:.95rem}
+.inline-cta a{font-weight:700;color:var(--accent)}
+.site-footer{background:var(--ink);color:#9DB2C8;font-size:.88rem}
+.footer-inner{max-width:1120px;margin:0 auto;padding:36px 20px;display:grid;grid-template-columns:1fr;gap:22px}
+@media(min-width:760px){.footer-inner{grid-template-columns:1.4fr 1fr 1fr}}
+.footer-inner h3{color:#fff;font-size:.95rem;margin-bottom:10px;font-weight:700}
+.footer-inner a{display:block;color:#9DB2C8;padding:3px 0}
+.footer-inner a:hover{color:#F7A25C}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding:16px 20px;text-align:center;color:#71879C}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#16304F"/><path d="M16 20h32v6H16zM16 32h32v6H16zM16 44h32v6H16z" fill="#E87A1F"/><circle cx="12" cy="23" r="3" fill="#F2B25C"/><circle cx="52" cy="23" r="3" fill="#F2B25C"/><circle cx="12" cy="35" r="3" fill="#F2B25C"/><circle cx="52" cy="35" r="3" fill="#F2B25C"/><circle cx="12" cy="47" r="3" fill="#F2B25C"/><circle cx="52" cy="47" r="3" fill="#F2B25C"/></svg>
+      <span>母线槽<span class="cn">.cn</span></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="../index.html">首页</a>
+      <a href="../huangye.html">企业黄页</a>
+      <a href="行业文章.html" class="on">行业文章</a>
+      <a class="cta" href="../huangye.html#apply">免费入驻</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="crumb"><a href="../index.html">首页</a> / <a href="行业文章.html">行业文章</a> / 配件选型</nav>
+  <h1>插接箱断路器怎么配？整定、分断与选择性</h1>
+  <div class="meta-line">母线槽.cn 行业指南 · 2026 年发布 · 阅读约 10 分钟</div>
+
+  <p>母线槽出问题，十次有六次出在插接箱。干线本身没事，插接箱里的断路器选小了、整定错了、分断能力不够，一次支路短路就能把整段母线拖下水。<strong>插接箱断路器</strong>看着是个标准件，实际要定三件事：额定电流、分断能力、脱扣整定，再加一件容易被忽略的——和上下级的配合。</p>
+
+  <div class="key-points"><strong>关键要点</strong><ul>
+    <li>GB/T 7251.6-2015 里，插接箱的正式名称是"分接单元"，是母线干线系统的成套部件，不是随便配个断路器装进铁盒。</li>
+    <li>额定电流按支路计算电流选，常见等级 100 / 160 / 250 / 400 / 630 / 800A；厂家普遍建议插接箱电流不超过干线额定的 50%。</li>
+    <li>分断能力按安装点的预期短路电流选，常见档位 25 / 36 / 70 / 100kA，Icu 不得低于该点短路电流。</li>
+    <li>过载保护的原则是：母线槽额定电流不小于断路器整定电流，也不小于实际通过母线的最大电流。</li>
+    <li>上级额定电流大，不等于有选择性；选择性要看时间-电流曲线，级联（后备保护）必须有厂家试验过的组合。</li>
+  </ul></div>
+
+  <h2>插接箱里的断路器，到底在保护谁</h2>
+  <p>先把这个关系理清，后面所有参数才有依据：</p>
+  <ul>
+    <li><strong>向下</strong>：保护插接箱下游的支路（电缆、末端配电箱、设备）。这是断路器的主职。</li>
+    <li><strong>向上</strong>：不承担保护母线干线的责任。干线由进线主开关保护。</li>
+    <li><strong>对本段母线</strong>：插接箱的取电点如果接触不良、发热，断路器帮不上忙——那是插接件的工艺与温升问题，不是保护电器能解决的。</li>
+  </ul>
+  <p>很多现场把"插接箱断路器"当成母线的保护开关，结果整定值按干线电流设，末端短路时它不跳，上级先跳，整层停电。这就是越级。</p>
+
+  <h2>参数一：额定电流</h2>
+  <p>按支路的计算电流选，而不是按"差不多大一点"选。步骤是：支路设备容量 → 需要系数 → 功率因数 → 计算电流 → 选标准等级。</p>
+  <p>举例：一层办公区末端箱计算电流 180A，选 200A 或 250A 插接箱；如果这一层的负荷还会增长（租户改造、加装充电桩），直接上 250A 更省事。</p>
+  <p>还有一条来自厂家选型手册的经验：<strong>单个插接箱的额定电流不宜超过干线额定电流的 50%</strong>。原因很实际——插接点是整条母线最薄弱的环节，一个点取走过半电流，局部温升会明显高于本体，长期运行不划算。这条不是规范强制，但属于行业通行的选型建议。</p>
+
+  <h2>参数二：分断能力</h2>
+  <p>分断能力要按插接箱<strong>安装位置</strong>的预期短路电流来定，不是按变压器容量拍脑袋。同一个项目里，靠近变配电室的插接箱和三十层顶上的插接箱，短路电流能差好几倍。</p>
+  <div class="table-wrap"><table>
+    <caption>插接箱断路器的三个关键参数与取法</caption>
+    <thead><tr><th scope="col">参数</th><th scope="col">怎么定</th><th scope="col">常见取值</th><th scope="col">定错的后果</th></tr></thead>
+    <tbody>
+      <tr><td>额定电流 In</td><td>支路计算电流，留 10%–25% 余量</td><td>100/160/250/400/630/800A</td><td>选小：频繁跳闸；选大：支路电缆失去保护</td></tr>
+      <tr><td>极限分断 Icu</td><td>安装点预期短路电流（做短路计算）</td><td>25/36/70/100kA</td><td>不够：短路时触头熔焊、炸箱</td></tr>
+      <tr><td>运行分断 Ics</td><td>按连续性要求，通常取 Icu 的 50%–100%</td><td>厂家样本给定</td><td>故障后无法继续使用，需整只更换</td></tr>
+      <tr><td>脱扣整定</td><td>长延时 Ir / 短延时 Isd / 瞬时 Ii</td><td>按支路与上下级曲线调</td><td>越级跳闸或拒动</td></tr>
+    </tbody>
+  </table></div>
+  <p>Icu 与 Ics 的区别常被混淆：Icu 是"能安全分断一次"的能力，Ics 是"分断后还能继续正常使用"的能力。医院、数据中心这类不能停的场所，Ics 要往高里选。</p>
+
+  <h2>参数三：脱扣整定</h2>
+  <p>塑壳断路器一般三段可调（长延时、短延时、瞬时），小规格只有热磁两段。整定的顺序是自下而上：</p>
+  <ol>
+    <li><strong>先定末端</strong>：末端配电箱的总开关按支路计算电流整定；</li>
+    <li><strong>再定插接箱</strong>：长延时 Ir 大于末端总开关的整定值，短延时/瞬时躲过下游最大启动电流（电机、UPS 冲击）；</li>
+    <li><strong>最后核对上级</strong>：进线主开关的短延时时间要比插接箱高一档，形成时间级差。</li>
+  </ol>
+  <p>一个常用的做法是留 0.1–0.2s 的时间级差，并保证上下级电流比不小于 1.5–2 倍。但这两个数字只是起点，最终要靠两条时间-电流曲线叠在一张图上核对，看有没有交叉。</p>
+
+  <h2>选择性：额定电流大一点就有了吗</h2>
+  <p>不是。上级额定大只能说明正常运行时不会误跳，故障时谁先跳，取决于两条曲线的相对位置和脱扣时间设定。</p>
+  <p>真正可靠的选择性有三种来源：</p>
+  <ul>
+    <li><strong>电流选择性</strong>：上下级瞬时整定值差得足够开，故障电流落在下级区间；</li>
+    <li><strong>时间选择性</strong>：上级加短延时，等下级先动作；</li>
+    <li><strong>能量选择性</strong>：上级限流型断路器把故障能量限制住，下级即使分断能力不足也能安全分断——这就是"级联"或"后备保护"。</li>
+  </ul>
+  <p>第三种最省钱，但<strong>必须是厂家做过试验并公开列出的组合</strong>，不能自己拿两个牌子的产品凑。低压配电设计规范和 IEC 都要求级联组合有试验依据，厂家样本里的"级联表"就是这个东西。</p>
+
+  <h2>母线槽本体要不要被"保护"</h2>
+  <p>要，但方式不同。行业里两家主流厂商的口径可以对照着看：</p>
+  <ul>
+    <li>过载保护：所选母线槽的电流等级，应<strong>不小于断路器的整定电流</strong>，也不小于工作时通过母线槽的最大电流；</li>
+    <li>短路保护：母线上允许的峰值电流应<strong>不小于断路器的限流值</strong>；</li>
+    <li>用断路器保护时，热磁脱扣按母线槽额定电流调整，母线槽可 100% 带载；</li>
+    <li>用熔断器保护时，熔断器额定电流要比母线槽额定电流<strong>低一个等级</strong>——因为熔断器的熔化特性偏慢，不降一档就保护不到。</li>
+  </ul>
+  <p>这几条合起来说明一件事：<strong>母线槽的进线保护电器，是按母线额定电流来配的，不是按变压器容量配的</strong>。变压器 1600kVA 配 2500A 母线，进线开关却按 3200A 选，母线就永远等不到保护。</p>
+
+  <h2>五个现场细节</h2>
+  <ol>
+    <li><strong>防护等级不能打折</strong>：插接箱装好后，该部位的防护等级不应低于母线槽本体，否则整条线路的水平被这一个点拉低；</li>
+    <li><strong>操作面朝通道</strong>：箱门要能完全打开，别对着墙或设备；</li>
+    <li><strong>带电插拔要有机械连锁</strong>：合闸状态插不进也拔不出，这是产品能力，不是操作习惯；</li>
+    <li><strong>接地跨接</strong>：箱体与母线外壳的接地要专门做，不能靠插接件的金属接触；</li>
+    <li><strong>整定值挂牌</strong>：把 Ir、Isd、Ii 的实际值写在箱门内侧，检修换人时不用重新推算。</li>
+  </ol>
+
+  <p>与<a href="muxiancao-chaji-xiang-xuanxing.html">插接箱选型</a>的分工：那篇讲插接箱的规格体系、箱体尺寸与配置组合；本篇只讲箱内断路器这三个参数怎么定。与<a href="muxiancao-chajiexiang-tjiexiang-qubie.html">插接箱与 T 接箱的区别</a>的分工：那篇讲两种取电方式的构造与适用场合。与<a href="muxiancao-baohu-peihe.html">母线槽保护配合</a>的分工：那篇是整条线路的保护配置全景，本篇聚焦插接箱这一级。</p>
+
+  <h2>常见问题（FAQ）</h2>
+  <div class="qa"><b>Q1：插接箱能不能用熔断器代替断路器？</b><p>可以，但有前提：熔断器额定电流要比母线槽额定电流低一个等级，且要考虑熔断器不能做精确过载保护、单相熔断会造成缺相。有电机负荷或需要频繁操作的支路，还是断路器更合适。</p></div>
+  <div class="qa"><b>Q2：插接箱断路器整定值能和干线主开关一样大吗？</b><p>不能。一样大就没有级差，故障时可能两只同时跳或上级先跳。插接箱整定值必须小于干线主开关，并留出时间级差。</p></div>
+  <div class="qa"><b>Q3：换了插接箱里的断路器，需要重新做短路校验吗？</b><p>要。分断能力、整定值、与上级的配合关系都变了。至少核对三件事：新断路器的 Icu 是否覆盖该点短路电流、整定值是否仍保护下游电缆、与上级是否还有选择性。</p></div>
+
+  <div class="cta-box">
+    <p class="cta-title">插接箱配置拿不准？让厂家出整定表</p>
+    <p>母线槽.cn 黄页收录母线槽与插接箱生产企业，可索取分接单元的整定建议与级联组合表，也可免费入驻。</p>
+    <a class="btn" href="../huangye.html#apply">进入企业黄页 / 免费入驻</a>
+  </div>
+
+  <div class="refs">
+    <strong>参考资料：</strong><br>
+    <a href="https://download.se.com/doc/SCDOC1141-Busway/SCDOC1141-Busway-20260730%20I-Line%20B.pdf" target="_blank" rel="noopener">施耐德 I-LINE B 系列高电流母线槽产品目录：母线槽过载与短路保护的选择原则</a><br>
+    <a href="https://www.electrical-installation.org/enwiki/Coordination_between_circuit-breakers" target="_blank" rel="noopener">Electrical Installation Guide：Coordination between circuit-breakers（级联/后备保护的实现条件）</a><br>
+    <a href="https://www.zoda-elect.com/母线槽选型与插接箱配置：工程实务要点/" target="_blank" rel="noopener">母线槽选型与插接箱配置：分接单元的配置要点（GB/T 7251.6-2015 口径）</a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>母线槽.cn</h3>
+      <p>专注母线槽行业的免费企业黄页平台，覆盖空气型、密集型、耐火、防水防潮、智能、照明母线槽的生产、经销、工程与设计咨询企业。</p>
+    </div>
+    <div>
+      <h3>站点导航</h3>
+      <a href="../index.html">首页</a>
+      <a href="../huangye.html">企业黄页</a>
+      <a href="../articles/母线槽是什么.html">母线槽百科</a>
+      <a href="../articles/母线槽厂家怎么选.html">厂家采购指南</a>
+      <a href="../articles/密集型母线槽规格型号.html">规格型号</a>
+      <a href="../articles/母线槽怎么安装.html">安装施工</a>
+    </div>
+    <div>
+      <h3>合作推广</h3>
+      <a href="https://172.lot-ml.com/ProductEn/Index/04a04744e3c8d9a6" target="_blank" rel="noopener">母线产品国际站 · 合作推广</a>
+      <a href="https://400.xn--fiqs8s/" target="_blank" rel="noopener">400.中国</a>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 母线槽.cn · 免费企业黄页 · 收录数据由管理员审核后自动同步</div>
+</footer>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "插接箱断路器怎么配？整定、分断与选择性",
+  "description": "插接箱里的断路器选错，轻则越级跳闸，重则母线槽被烧。讲清额定电流、分断能力、脱扣整定三参数与上下级选择性配合。",
+  "inLanguage": "zh-CN",
+  "author": {"@type": "Organization", "name": "母线槽.cn"},
+  "publisher": {"@type": "Organization", "name": "母线槽.cn"},
+  "datePublished": "2026-12-24",
+  "mainEntityOfPage": "https://xn--ubwp2bz56a.cn/articles/muxiancao-chajiexiang-duanluqi.html",
+  "about": ["插接箱断路器", "母线槽插接箱", "插接箱整定", "断路器选择性", "母线槽分接单元"]
+}
+</script>
+</body>
+</html>

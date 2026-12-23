@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>母线槽工程量清单怎么编？编码、单位与定额 - 母线槽.cn</title>
+<meta name="description" content="母线槽清单编码、计量单位、计算规则常被算错：清单按米、定额按10米，配件与分线箱另计。附 200m 竖井干线的清单示例。">
+<meta name="keywords" content="母线槽工程量清单,母线槽清单编码,母线槽定额,母线槽计量,母线槽预算">
+<link rel="canonical" href="https://xn--ubwp2bz56a.cn/articles/muxiancao-gongchengliang-qingdan.html">
+<meta property="og:type" content="article" />
+<meta property="og:title" content="母线槽工程量清单怎么编？编码、单位与定额" />
+<meta property="og:description" content="母线槽清单编码、计量单位、计算规则常被算错：清单按米、定额按10米，配件与分线箱另计。附 200m 竖井干线的清单示例。" />
+<meta property="og:url" content="https://xn--ubwp2bz56a.cn/articles/muxiancao-gongchengliang-qingdan.html" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B2540'/%3E%3Cpath d='M16 20h32v6H16zM16 32h32v6H16zM16 44h32v6H16z' fill='%23E87A1F'/%3E%3Ccircle cx='12' cy='23' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='52' cy='23' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='12' cy='35' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='52' cy='35' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='12' cy='47' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='52' cy='47' r='3' fill='%23F2B25C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap">
+<style>
+:root{--ink:#0B2540;--navy:#123A5E;--steel:#EAF0F6;--line:#D6DFE9;--paper:#FFFFFF;--accent:#E87A1F;--text:#23303F;--muted:#5B6B7C}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--text);background:var(--paper);line-height:1.85;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.site-header{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;max-width:1120px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.15rem;letter-spacing:.5px}
+.brand svg{width:30px;height:30px}.brand .cn{color:#F2B25C;font-weight:700}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{padding:8px 12px;border-radius:8px;font-size:.95rem;color:#E8EEF6}
+.nav a:hover{background:rgba(255,255,255,.12)}
+.nav a.on{background:rgba(232,122,31,.18);color:#F7B06A}
+.nav .cta{background:var(--accent);color:#fff;font-weight:700}
+.nav .cta:hover{background:#D16A15}
+.article-wrap{max-width:820px;margin:0 auto;padding:40px 20px 60px}
+.crumb{font-size:.85rem;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--accent)}
+.article-wrap h1{font-size:1.85rem;color:var(--ink);font-weight:900;line-height:1.4;margin-bottom:14px}
+@media(min-width:860px){.article-wrap h1{font-size:2.2rem}}
+.meta-line{color:var(--muted);font-size:.85rem;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:26px}
+.article-wrap h2{font-size:1.3rem;color:var(--navy);font-weight:900;margin:34px 0 14px;padding-left:12px;border-left:4px solid var(--accent)}
+.article-wrap h3{font-size:1.1rem;color:var(--ink);font-weight:700;margin:20px 0 10px}
+.article-wrap p{margin-bottom:14px}
+.article-wrap ul{margin:0 0 16px 0;padding-left:0;list-style:none}
+.article-wrap li{position:relative;padding:5px 0 5px 26px;margin-bottom:4px}
+.article-wrap li::before{content:"";position:absolute;left:2px;top:14px;width:14px;height:14px;border-radius:4px;background:#FBE9D8}
+.article-wrap ol{margin:0 0 16px 0;padding-left:22px}
+.article-wrap ol li{position:static;padding:0;margin-bottom:6px;list-style:decimal}
+.article-wrap strong{color:var(--ink)}
+.article-wrap .qa{background:#F7FAFD;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.article-wrap .qa b{display:block;color:var(--ink);margin-bottom:6px}
+.article-wrap .refs{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);margin-top:36px;padding-top:16px}
+.article-wrap .refs a{color:var(--navy);word-break:break-all}
+.cta-box{margin-top:40px;background:linear-gradient(140deg,#0B2540,#123A5E);color:#fff;border-radius:14px;padding:26px 24px;text-align:center}
+.cta-box h2{font-size:1.25rem;font-weight:900;border-left:0;padding-left:0;margin:0 0 10px}
+.cta-box .cta-title{font-size:1.25rem;font-weight:900;margin:0 0 10px}
+.cta-box p{color:#BFD2E6;font-size:.93rem;margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:700;font-size:.98rem;background:var(--accent);color:#fff}
+.btn:hover{background:#D16A15}
+.table-wrap{overflow-x:auto;margin:20px 0}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left}
+th{background:var(--steel);font-weight:700;color:var(--ink)}
+tr:nth-child(even){background:#FAFCFD}
+.key-points{background:#F7FAFD;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:16px 20px;margin:0 0 28px 0}
+.key-points strong{display:block;font-size:.95rem;margin-bottom:8px}
+.key-points ul{margin:0;padding-left:20px}
+.key-points li{list-style:disc;padding:3px 0}
+.inline-cta{background:linear-gradient(135deg,#FFF4E6,#FFF8F0);border:1px solid #F0D9B8;border-radius:10px;padding:14px 18px;margin:20px 0}
+.inline-cta p{margin:0 0 8px;font-size:.95rem}
+.inline-cta a{font-weight:700;color:var(--accent)}
+.site-footer{background:var(--ink);color:#9DB2C8;font-size:.88rem}
+.footer-inner{max-width:1120px;margin:0 auto;padding:36px 20px;display:grid;grid-template-columns:1fr;gap:22px}
+@media(min-width:760px){.footer-inner{grid-template-columns:1.4fr 1fr 1fr}}
+.footer-inner h3{color:#fff;font-size:.95rem;margin-bottom:10px;font-weight:700}
+.footer-inner a{display:block;color:#9DB2C8;padding:3px 0}
+.footer-inner a:hover{color:#F7A25C}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding:16px 20px;text-align:center;color:#71879C}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#16304F"/><path d="M16 20h32v6H16zM16 32h32v6H16zM16 44h32v6H16z" fill="#E87A1F"/><circle cx="12" cy="23" r="3" fill="#F2B25C"/><circle cx="52" cy="23" r="3" fill="#F2B25C"/><circle cx="12" cy="35" r="3" fill="#F2B25C"/><circle cx="52" cy="35" r="3" fill="#F2B25C"/><circle cx="12" cy="47" r="3" fill="#F2B25C"/><circle cx="52" cy="47" r="3" fill="#F2B25C"/></svg>
+      <span>母线槽<span class="cn">.cn</span></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="../index.html">首页</a>
+      <a href="../huangye.html">企业黄页</a>
+      <a href="行业文章.html" class="on">行业文章</a>
+      <a class="cta" href="../huangye.html#apply">免费入驻</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="crumb"><a href="../index.html">首页</a> / <a href="行业文章.html">行业文章</a> / 采购与预算</nav>
+  <h1>母线槽工程量清单怎么编？编码、单位与定额</h1>
+  <div class="meta-line">母线槽.cn 行业指南 · 2026 年发布 · 阅读约 11 分钟</div>
+
+  <p>编母线槽的清单，最常错在三处：编码找错、单位混用、把配件塞进米数里。这三处一错，后面的综合单价、主材费、措施费全跟着错，结算时被审减是必然的。<strong>母线槽工程量清单</strong>不难，难在口径要一次说清。</p>
+
+  <div class="key-points"><strong>关键要点</strong><ul>
+    <li>低压封闭式插接母线槽在通用安装工程清单里对应 030403006，高压共箱母线为 030403005（以现行清单规范与省级实施细则为准）。</li>
+    <li>清单计量单位是"m"，按设计图示安装轴线长度计算，<strong>不计算安装损耗量</strong>。</li>
+    <li>定额单位常为"10m"，套价前必须换算；部分省份规定竖井内安装的人工费与机械费乘以系数 2。</li>
+    <li>弯头、三通、变容节、膨胀节等专用配件按数量另计主材费；分线箱、始端箱按"台"单独列项。</li>
+    <li>定额编制时通常按每 10m 含 3 个直线段和 1 个弯头考虑，实际弯头超出要调整。</li>
+  </ul></div>
+
+  <h2>第一步：找对编码</h2>
+  <p>通用安装工程的清单编码是 12 位，前 9 位是规范给定的项目编码。母线安装在第 03 章（安装工程）、D.3 节，编码前缀 030403：</p>
+  <div class="table-wrap"><table>
+    <caption>母线类清单编码对照（GB 50856 体系）</caption>
+    <thead><tr><th scope="col">项目</th><th scope="col">编码</th><th scope="col">常见单位</th><th scope="col">说明</th></tr></thead>
+    <tbody>
+      <tr><td>软母线</td><td>030403001</td><td>m</td><td>按单相长度总长加预留</td></tr>
+      <tr><td>矩形母线、引下线</td><td>030403002</td><td>m</td><td>硬母线，含预留长度</td></tr>
+      <tr><td>槽形母线</td><td>030403003</td><td>m</td><td>硬母线，含预留长度</td></tr>
+      <tr><td>高压共箱母线</td><td>030403005</td><td>m</td><td>按箱体断面与每相片数区分</td></tr>
+      <tr><td>低压封闭式插接母线槽</td><td>030403006</td><td>m</td><td>按每相额定电流区分，不分铜铝、不分线制</td></tr>
+    </tbody>
+  </table></div>
+  <p>注意最后一行：低压封闭式插接母线槽<strong>只按每相额定电流分档</strong>，不分铜排还是铝排、不分三相四线还是三相五线。这意味着如果你在项目特征里写了"铜导体、五线制"，属于把报价条件写进特征，是允许的；但不能因此另外立一个编码重复计量。</p>
+
+  <h2>第二步：单位与计算规则</h2>
+  <p>清单与定额的单位不是一回事，这是最容易翻车的地方：</p>
+  <ul>
+    <li><strong>清单</strong>：单位 m，按设计图示安装轴线长度计算；</li>
+    <li><strong>定额</strong>：单位多为 10m，套价时数量要除以 10；</li>
+    <li><strong>损耗</strong>：计算长度时不计算安装损耗量，损耗已经含在定额消耗量里；</li>
+    <li><strong>主材</strong>：母线槽本体与专用配件按安装数量另计主材费，主材单价按询价或造价信息；</li>
+    <li><strong>竖井</strong>：在电气竖井内安装时，部分省份定额规定人工费与机械费分别乘以系数 2。</li>
+  </ul>
+  <p>那条"竖井系数"值钱。一条 200m 的住宅竖向干线，如果不乘这个系数，安装费少算一半，报价看着低，做完就亏。投标时若招标文件已明确系数，按文件；没明确，按当地定额说明执行并在答疑中确认。</p>
+
+  <h2>第三步：哪些要单独列项</h2>
+  <p>母线槽本体之外的部件，都不能混进"米"里：</p>
+  <div class="table-wrap"><table>
+    <caption>母线槽系统的清单拆分建议</caption>
+    <thead><tr><th scope="col">部件</th><th scope="col">计量方式</th><th scope="col">常见处理</th></tr></thead>
+    <tbody>
+      <tr><td>直线段本体</td><td>m（轴线长度）</td><td>主项 030403006</td></tr>
+      <tr><td>弯头、三通、变容节、膨胀节</td><td>个 / 套</td><td>按数量计主材，安装含在主项或按补充项</td></tr>
+      <tr><td>始端箱（进线箱）</td><td>台</td><td>按电流等级单列</td></tr>
+      <tr><td>分线箱（插接箱）</td><td>台</td><td>按电流等级单列，箱内断路器另计或含在箱内</td></tr>
+      <tr><td>支架、吊架</td><td>kg / 套</td><td>按设计量或含在定额内，看当地口径</td></tr>
+      <tr><td>防火封堵</td><td>处 / m²</td><td>单独列，别漏</td></tr>
+    </tbody>
+  </table></div>
+  <p>配件为什么必须拆出来？因为母线槽的弯头、三通是工厂定制件，单价按"个"算，一个变容节的价格可能顶两三米直线段。全塞进米数里，一是单价失真，二是结算时没法核对数量。</p>
+
+  <h2>第四步：项目特征怎么写</h2>
+  <p>项目特征是报价的基础，写不全就会被"低标高结"。母线槽至少要写清六项：</p>
+  <ol>
+    <li>名称与类型（密集型 / 空气型 / 浇注型 / 耐火型）；</li>
+    <li>每相额定电流（A）与极数、线制；</li>
+    <li>导体材质（铜/铝）与每相截面（如需要）；</li>
+    <li>防护等级（IP 代码）；</li>
+    <li>外壳材质与表面处理（镀锌、喷塑、铝型材、不锈钢）；</li>
+    <li>耐火要求（如为消防干线，注明耐火等级与试验依据）。</li>
+  </ol>
+  <p>这六项里缺任意一项，投标人就可以按最低配置报价，进场后再谈"你这是普通型，要升级得加钱"。</p>
+
+  <h2>一个 200m 竖井干线的清单示例</h2>
+  <div class="table-wrap"><table>
+    <caption>示例：住宅竖向干线 1000A/5P 密集型母线槽（仅示范列项结构，数量为示意）</caption>
+    <thead><tr><th scope="col">序号</th><th scope="col">项目名称</th><th scope="col">编码</th><th scope="col">单位</th><th scope="col">数量</th><th scope="col">备注</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>低压封闭式插接母线槽 1000A/5P IP54</td><td>030403006</td><td>m</td><td>200</td><td>轴线长度，竖井内，人工机械乘系数</td></tr>
+      <tr><td>2</td><td>母线槽始端箱 1000A</td><td>单列</td><td>台</td><td>1</td><td>与变压器或进线柜连接</td></tr>
+      <tr><td>3</td><td>母线槽插接箱 250A（含断路器）</td><td>单列</td><td>台</td><td>18</td><td>按层设置</td></tr>
+      <tr><td>4</td><td>变容节 1000A→630A</td><td>单列</td><td>个</td><td>1</td><td>上部楼层降容</td></tr>
+      <tr><td>5</td><td>膨胀节</td><td>单列</td><td>个</td><td>3</td><td>直线超 80m，每 50–60m 一处</td></tr>
+      <tr><td>6</td><td>穿楼板防火封堵</td><td>单列</td><td>处</td><td>30</td><td>每层一处</td></tr>
+    </tbody>
+  </table></div>
+  <p>看得出规律：<strong>米数只管直线，箱体按台，配件按个，封堵按处。</strong>四类分开，结算时谁也说不清的地方就没有了。</p>
+
+  <h2>四个最容易算错的地方</h2>
+  <ul>
+    <li><strong>把配件塞进米数</strong>：导致综合单价虚高，评标时被判"不平衡报价"；</li>
+    <li><strong>套用硬母线的预留长度</strong>：带形、槽形母线终端有 0.3m 的预留规定，母线槽不适用——母线槽按轴线长度，不算预留也不算损耗；</li>
+    <li><strong>漏计竖井系数</strong>：住宅、超高层项目必踩，直接影响安装费；</li>
+    <li><strong>主材费与安装费混算</strong>：清单综合单价里应含安装费与主材费（或主材单列），混在一起就无法应对铜价波动调整。</li>
+  </ul>
+
+  <p>与<a href="muxiancao-anzhuang-zaojia.html">母线槽安装造价</a>的分工：那篇讲安装费由哪些工序构成、综合单价怎么来的；本篇讲清单怎么列、单位怎么换、特征怎么写。与<a href="muxiancao-jiage-goucheng.html">母线槽价格构成</a>的分工：那篇拆主材价格的六项成本，本篇拆清单的结构。与<a href="muxiancao-zhaobiao-jishu-guige.html">招标技术规格书</a>的分工：那篇写给设计和管理人员看的技术条款，本篇是给造价人员的计量口径。</p>
+
+  <h2>常见问题（FAQ）</h2>
+  <div class="qa"><b>Q1：母线槽的弯头要单独算钱吗？</b><p>要。弯头、三通是工厂定制件，通常按"个"计主材费；安装费是否含在直线段定额里，按当地定额说明。若定额已按每 10m 含 3 直线段 + 1 弯头考虑，超出部分另行调整。</p></div>
+  <div class="qa"><b>Q2：竖井内安装系数各地都有吗？</b><p>不是全国统一。部分省份定额明确"竖井内安装人工费、机械费乘以系数 2"，也有省份按高度分档。编标前查当地定额说明与费用定额，并在招标答疑中确认口径。</p></div>
+  <div class="qa"><b>Q3：图纸上标的是水平段加垂直段，长度怎么取？</b><p>按安装轴线长度，即母线槽实际敷设路径的中心线长度累加，含弯头处的展开长度；不含柜内预留、不含未安装的备料。与土建预留洞、竖井尺寸核对一遍，避免现场改路径后无法结算。</p></div>
+
+  <div class="cta-box">
+    <p class="cta-title">清单要核对？让厂家按台按个给明细</p>
+    <p>母线槽.cn 黄页收录母线槽生产企业，可索取按段、按件的报价明细与配件单价表，也可免费入驻。</p>
+    <a class="btn" href="../huangye.html#apply">进入企业黄页 / 免费入驻</a>
+  </div>
+
+  <div class="refs">
+    <strong>参考资料：</strong><br>
+    <a href="https://www.sjms.info/index.php/default/content/20024.html" target="_blank" rel="noopener">第四册 第三章 绝缘子、母线安装工程：低压封闭式插接母线槽按轴线长度以 m 计量、不算损耗，分线箱与始端箱按台计量</a><br>
+    <a href="https://www.zaojia.com/info/100002597" target="_blank" rel="noopener">厦门市建设工程造价站：母线槽计量规则问答（低压封闭式插接母线槽按 m、配件另计、分线箱按台）</a><br>
+    <a href="https://www.mohurd.gov.cn/api-gateway/jpaas-web-server/front/document/download?fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6BJ6yM%2FAU1LVtmOVIvNjcuodKrYMbtEVykYUOoISn7rd4Ey8r9AHhkwstwZzbdX%2BbMWIL96vvoS04ZWlOqaQ3Py9Udq%2BG%2BzQaQwUxCeeDjCrmOzSfSft6%2BKD4zVyXZUVRRxxCfUnCgPMO2U%2FZZ7156I%3D&fileName=%E9%80%9A%E7%94%A8%E5%AE%89%E8%A3%85%E5%B7%A5%E7%A8%8B%E5%B7%A5%E7%A8%8B%E9%87%8F%E8%AE%A1%E7%AE%97%E6%A0%87%E5%87%86.pdf" target="_blank" rel="noopener">住房和城乡建设部：通用安装工程工程量计算标准（GB 50856 修订版）</a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>母线槽.cn</h3>
+      <p>专注母线槽行业的免费企业黄页平台，覆盖空气型、密集型、耐火、防水防潮、智能、照明母线槽的生产、经销、工程与设计咨询企业。</p>
+    </div>
+    <div>
+      <h3>站点导航</h3>
+      <a href="../index.html">首页</a>
+      <a href="../huangye.html">企业黄页</a>
+      <a href="../articles/母线槽是什么.html">母线槽百科</a>
+      <a href="../articles/母线槽厂家怎么选.html">厂家采购指南</a>
+      <a href="../articles/密集型母线槽规格型号.html">规格型号</a>
+      <a href="../articles/母线槽怎么安装.html">安装施工</a>
+    </div>
+    <div>
+      <h3>合作推广</h3>
+      <a href="https://172.lot-ml.com/ProductEn/Index/04a04744e3c8d9a6" target="_blank" rel="noopener">母线产品国际站 · 合作推广</a>
+      <a href="https://400.xn--fiqs8s/" target="_blank" rel="noopener">400.中国</a>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 母线槽.cn · 免费企业黄页 · 收录数据由管理员审核后自动同步</div>
+</footer>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "母线槽工程量清单怎么编？编码、单位与定额",
+  "description": "母线槽清单编码、计量单位、计算规则常被算错：清单按米、定额按10米，配件与分线箱另计。附 200m 竖井干线的清单示例。",
+  "inLanguage": "zh-CN",
+  "author": {"@type": "Organization", "name": "母线槽.cn"},
+  "publisher": {"@type": "Organization", "name": "母线槽.cn"},
+  "datePublished": "2026-12-24",
+  "mainEntityOfPage": "https://xn--ubwp2bz56a.cn/articles/muxiancao-gongchengliang-qingdan.html",
+  "about": ["母线槽工程量清单", "母线槽清单编码", "母线槽定额", "母线槽计量", "母线槽预算"]
+}
+</script>
+</body>
+</html>
