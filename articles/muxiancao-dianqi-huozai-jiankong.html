@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>母线槽回路要不要做电气火灾监控？监测点与 300mA - 母线槽.cn</title>
+<meta name="description" content="GB 51348 明确：配电回路为封闭母线槽时，宜在分支线路总开关下端口测量剩余电流。讲清必设场所、监测点、300mA 与测温报警值。">
+<meta name="keywords" content="母线槽电气火灾监控,剩余电流监测,封闭母线槽 剩余电流,电气火灾监控 300mA,母线槽消防">
+<link rel="canonical" href="https://xn--ubwp2bz56a.cn/articles/muxiancao-dianqi-huozai-jiankong.html">
+<meta property="og:type" content="article" />
+<meta property="og:title" content="母线槽回路要不要做电气火灾监控？监测点与 300mA" />
+<meta property="og:description" content="GB 51348 明确：配电回路为封闭母线槽时，宜在分支线路总开关下端口测量剩余电流。讲清必设场所、监测点、300mA 与测温报警值。" />
+<meta property="og:url" content="https://xn--ubwp2bz56a.cn/articles/muxiancao-dianqi-huozai-jiankong.html" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B2540'/%3E%3Cpath d='M16 20h32v6H16zM16 32h32v6H16zM16 44h32v6H16z' fill='%23E87A1F'/%3E%3Ccircle cx='12' cy='23' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='52' cy='23' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='12' cy='35' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='52' cy='35' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='12' cy='47' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='52' cy='47' r='3' fill='%23F2B25C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap">
+<style>
+:root{--ink:#0B2540;--navy:#123A5E;--steel:#EAF0F6;--line:#D6DFE9;--paper:#FFFFFF;--accent:#E87A1F;--text:#23303F;--muted:#5B6B7C}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--text);background:var(--paper);line-height:1.85;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.site-header{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;max-width:1120px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.15rem;letter-spacing:.5px}
+.brand svg{width:30px;height:30px}.brand .cn{color:#F2B25C;font-weight:700}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{padding:8px 12px;border-radius:8px;font-size:.95rem;color:#E8EEF6}
+.nav a:hover{background:rgba(255,255,255,.12)}
+.nav a.on{background:rgba(232,122,31,.18);color:#F7B06A}
+.nav .cta{background:var(--accent);color:#fff;font-weight:700}
+.nav .cta:hover{background:#D16A15}
+.article-wrap{max-width:820px;margin:0 auto;padding:40px 20px 60px}
+.crumb{font-size:.85rem;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--accent)}
+.article-wrap h1{font-size:1.85rem;color:var(--ink);font-weight:900;line-height:1.4;margin-bottom:14px}
+@media(min-width:860px){.article-wrap h1{font-size:2.2rem}}
+.meta-line{color:var(--muted);font-size:.85rem;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:26px}
+.article-wrap h2{font-size:1.3rem;color:var(--navy);font-weight:900;margin:34px 0 14px;padding-left:12px;border-left:4px solid var(--accent)}
+.article-wrap h3{font-size:1.1rem;color:var(--ink);font-weight:700;margin:20px 0 10px}
+.article-wrap p{margin-bottom:14px}
+.article-wrap ul{margin:0 0 16px 0;padding-left:0;list-style:none}
+.article-wrap li{position:relative;padding:5px 0 5px 26px;margin-bottom:4px}
+.article-wrap li::before{content:"";position:absolute;left:2px;top:14px;width:14px;height:14px;border-radius:4px;background:#FBE9D8}
+.article-wrap ol{margin:0 0 16px 0;padding-left:22px}
+.article-wrap ol li{position:static;padding:0;margin-bottom:6px;list-style:decimal}
+.article-wrap strong{color:var(--ink)}
+.article-wrap .qa{background:#F7FAFD;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.article-wrap .qa b{display:block;color:var(--ink);margin-bottom:6px}
+.article-wrap .refs{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);margin-top:36px;padding-top:16px}
+.article-wrap .refs a{color:var(--navy);word-break:break-all}
+.cta-box{margin-top:40px;background:linear-gradient(140deg,#0B2540,#123A5E);color:#fff;border-radius:14px;padding:26px 24px;text-align:center}
+.cta-box h2{font-size:1.25rem;font-weight:900;border-left:0;padding-left:0;margin:0 0 10px}
+.cta-box .cta-title{font-size:1.25rem;font-weight:900;margin:0 0 10px}
+.cta-box p{color:#BFD2E6;font-size:.93rem;margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:700;font-size:.98rem;background:var(--accent);color:#fff}
+.btn:hover{background:#D16A15}
+.table-wrap{overflow-x:auto;margin:20px 0}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left}
+th{background:var(--steel);font-weight:700;color:var(--ink)}
+tr:nth-child(even){background:#FAFCFD}
+.key-points{background:#F7FAFD;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:16px 20px;margin:0 0 28px 0}
+.key-points strong{display:block;font-size:.95rem;margin-bottom:8px}
+.key-points ul{margin:0;padding-left:20px}
+.key-points li{list-style:disc;padding:3px 0}
+.inline-cta{background:linear-gradient(135deg,#FFF4E6,#FFF8F0);border:1px solid #F0D9B8;border-radius:10px;padding:14px 18px;margin:20px 0}
+.inline-cta p{margin:0 0 8px;font-size:.95rem}
+.inline-cta a{font-weight:700;color:var(--accent)}
+.site-footer{background:var(--ink);color:#9DB2C8;font-size:.88rem}
+.footer-inner{max-width:1120px;margin:0 auto;padding:36px 20px;display:grid;grid-template-columns:1fr;gap:22px}
+@media(min-width:760px){.footer-inner{grid-template-columns:1.4fr 1fr 1fr}}
+.footer-inner h3{color:#fff;font-size:.95rem;margin-bottom:10px;font-weight:700}
+.footer-inner a{display:block;color:#9DB2C8;padding:3px 0}
+.footer-inner a:hover{color:#F7A25C}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding:16px 20px;text-align:center;color:#71879C}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#16304F"/><path d="M16 20h32v6H16zM16 32h32v6H16zM16 44h32v6H16z" fill="#E87A1F"/><circle cx="12" cy="23" r="3" fill="#F2B25C"/><circle cx="52" cy="23" r="3" fill="#F2B25C"/><circle cx="12" cy="35" r="3" fill="#F2B25C"/><circle cx="52" cy="35" r="3" fill="#F2B25C"/><circle cx="12" cy="47" r="3" fill="#F2B25C"/><circle cx="52" cy="47" r="3" fill="#F2B25C"/></svg>
+      <span>母线槽<span class="cn">.cn</span></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="../index.html">首页</a>
+      <a href="../huangye.html">企业黄页</a>
+      <a href="行业文章.html" class="on">行业文章</a>
+      <a class="cta" href="../huangye.html#apply">免费入驻</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="crumb"><a href="../index.html">首页</a> / <a href="行业文章.html">行业文章</a> / 消防与安全</nav>
+  <h1>母线槽回路要不要做电气火灾监控？监测点与 300mA</h1>
+  <div class="meta-line">母线槽.cn 行业指南 · 2026 年发布 · 阅读约 11 分钟</div>
+
+  <p>母线槽是长距离、大容量的干线，一旦绝缘受损，故障点往往藏在几百米之外的某一段里。这正是电气火灾监控要解决的问题。GB 51348-2019 第 13.5 节里有一句直接点了母线槽：<strong>当配电回路为封闭母线槽或预制分支电缆时，宜在分支线路总开关下端口测量</strong>。这一句决定了监测点该设在哪，也解释了为什么很多项目把探测器装错位置后天天误报。</p>
+
+  <div class="key-points"><strong>关键要点</strong><ul>
+    <li>封闭母线槽回路的剩余电流监测点，宜设在分支线路总开关下端口，而不是变电所低压柜里。</li>
+    <li>剩余电流式探测器的动作报警值宜为 300mA，来源是 IEC 60364-4-42-422 的火灾防护规定。</li>
+    <li>测温式探测器的报警值宜按所选电缆最高耐温的 70%~80% 设定，且应能 0℃~150℃ 连续可调。</li>
+    <li>已设置人身防护用剩余电流保护电器的回路，不应重复设置剩余电流式电气火灾监控器。</li>
+    <li>机场航站楼、大城市综合体、三级乙等及以上医院病房楼、城市轨道交通、一类交通隧道等场所属于应设范围。</li>
+  </ul></div>
+
+  <h2>先判断：你的建筑要不要设</h2>
+  <p>GB 51348-2019 第 13.2.2 条列出了除 GB 50016 规定之外、非消防负荷配电回路应设电气火灾监控系统的场所，摘其要点：</p>
+  <div class="table-wrap"><table>
+    <caption>应设电气火灾监控系统的主要场所（GB 51348-2019 13.2.2 摘要）</caption>
+    <thead><tr><th scope="col">类别</th><th scope="col">具体场所</th></tr></thead>
+    <tbody>
+      <tr><td>交通建筑</td><td>民用机场航站楼，一级、二级汽车客运站，一级、二级港口客运站</td></tr>
+      <tr><td>商业旅馆</td><td>建筑总面积大于 3000㎡ 的旅馆建筑、商场和超市</td></tr>
+      <tr><td>观演体育</td><td>1500 座以上电影院剧场、3000 座以上体育馆、2000 座以上会堂、20000 座以上体育场</td></tr>
+      <tr><td>文化博览</td><td>藏书超过 50 万册的图书馆，省级及以上博物馆、美术馆、文化馆、科技馆</td></tr>
+      <tr><td>医疗</td><td>三级乙等及以上医院的病房楼、门诊楼</td></tr>
+      <tr><td>调度与档案</td><td>省市级及以上电力调度楼、电信楼、邮政楼、防灾指挥调度楼、广播电视楼、档案楼</td></tr>
+      <tr><td>轨道交通与隧道</td><td>城市轨道交通、一类交通隧道工程</td></tr>
+      <tr><td>人员密集</td><td>地下、半地下或地上四层及以上歌舞娱乐放映游艺场所；幼儿园、中小学寄宿宿舍、老年人照料设施</td></tr>
+    </tbody>
+  </table></div>
+  <p>这份清单里，母线槽用得最多的正是机场、商场、医院、轨道交通、隧道这几类——也就是说，<strong>母线槽项目大概率落在必须设的范围里</strong>。设计阶段漏了这一项，后期补做要重新穿线、加装探测器，代价远高于一次做对。</p>
+
+  <h2>母线槽为什么容易误报</h2>
+  <p>剩余电流测量的是"流过多少电流没回来"。线路越长、截面越大，对地分布电容越大，正常运行时就会有一份"自然漏流"。母线槽几百米一条干线，分布电容比普通电缆大得多，把监测点设在变电所出线柜，量到的就是整条干线的总漏流，稍有湿度变化就报警。</p>
+  <p>规范的解决办法写得很具体：<strong>300A 以上宜在楼层配电箱进线开关下端口测量</strong>；<strong>回路为封闭母线槽或预制分支电缆时，宜在分支线路总开关下端口测量</strong>。把监测点从干线首端挪到每个分支的末端，量到的只是这一段支路的漏流，自然漏流小、报警更可信。</p>
+
+  <h2>监测点设在哪：一张对照表</h2>
+  <div class="table-wrap"><table>
+    <caption>电气火灾监控监测点的设置位置（依 GB 51348-2019 13.5.3）</caption>
+    <thead><tr><th scope="col">回路情况</th><th scope="col">监测点位置</th><th scope="col">原因</th></tr></thead>
+    <tbody>
+      <tr><td>计算电流 300A 及以下</td><td>变电所低压配电室或总配电室集中测量</td><td>回路短，自然漏流影响小</td></tr>
+      <tr><td>计算电流 300A 以上</td><td>楼层配电箱进线开关下端口</td><td>避免整条干线漏流叠加</td></tr>
+      <tr><td>封闭母线槽</td><td>分支线路总开关下端口</td><td>按支路分段测量，减少误报</td></tr>
+      <tr><td>预制分支电缆</td><td>分支线路总开关下端口</td><td>同上</td></tr>
+      <tr><td>低压进线的建筑物</td><td>总开关下分支回路</td><td>无高压侧可集中测量</td></tr>
+      <tr><td>文物建筑、砖木结构古建筑</td><td>电源进线总开关下端口</td><td>火灾风险高，全段监测</td></tr>
+    </tbody>
+  </table></div>
+  <p>注意"分支线路总开关下端口"的落点：插接箱内的进线开关下方，而不是插接箱出线侧。这个细节决定探测器能不能把插接箱本身的故障也覆盖进去。</p>
+
+  <h2>报警值怎么定</h2>
+  <h3>剩余电流：300mA</h3>
+  <p>规范给出的推荐值是 300mA，条文说明指出这个数值引自 IEC 60364-4-42-422 的火灾防护规定——泄漏电流达到这个量级，就具备了引燃能力。同时规范要求探测器<strong>具备门槛电平连续可调</strong>，因为每条回路的自然漏流不同，固定门槛必然误报或漏报。</p>
+  <h3>温度：按电缆耐温的 70%~80%</h3>
+  <p>测温式探测器的报警值按所选线缆最高耐温的 70%~80% 设定，并要求 0℃~150℃ 连续可调。母线槽的关注点与电缆略有不同：<strong>要测温的是接头与插接点</strong>，不是整段外壳。条文说明要求温度监测点与剩余电流监测点设在同一部位，且电缆与保护电器接驳处应设温度监测，采用直接接触方式，覆盖 LA、LB、LC、N 四线。</p>
+
+  <h2>与插接箱、断路器的配合</h2>
+  <p>母线槽系统的分支点在插接箱，电气火灾监控的探测器通常也装在这里。三个配合关系要理清：</p>
+  <ul>
+    <li><strong>人身防护优先</strong>：已经装了 30mA 级剩余电流保护电器的回路（如插座回路），不应重复设置剩余电流式电气火灾监控器——规范 13.5.4 是"不应"，不是"不宜"；</li>
+    <li><strong>与断路器分工</strong>：断路器管过载与短路，电气火灾监控管"缓慢发展的绝缘劣化"，两者不替代；</li>
+    <li><strong>与消防联动</strong>：电气火灾监控报警一般只报警不跳闸，动作于信号；需要切断时由消防联动或人工确认执行。</li>
+  </ul>
+
+  <h2>施工与验收要点</h2>
+  <ol>
+    <li><strong>系统归属</strong>：设有火灾自动报警系统的场所，电气火灾监控系统应作为其子系统独立设置；</li>
+    <li><strong>控制器位置</strong>：应安装在消防控制室，由消防控制室统一管理；</li>
+    <li><strong>线路要求</strong>：导线选择、敷设、供电电源与接地，均与火灾自动报警系统要求相同；</li>
+    <li><strong>点位编号</strong>：在火灾报警控制器上的显示应区别于火灾探测器编号，否则值班人员分不清是"着火"还是"漏电"；</li>
+    <li><strong>图形显示</strong>：系统应能实时传送监控信息，显示数值与报警部位；</li>
+    <li><strong>调试</strong>：逐条回路实测自然漏流，把门槛调到实测值之上、300mA 之下，这是避免误报最有效的一步。</li>
+  </ol>
+  <p>最后一条是现场经验：<strong>不实测自然漏流就按出厂默认值投运，几乎必然在潮湿季节连续误报</strong>，几次之后值班人员就会把报警当噪声，系统等于没装。</p>
+
+  <p>与<a href="xiaofang-ganxian-muxiancao-kuangwu-dianlan.html">消防干线用母线槽还是矿物电缆</a>的分工：那篇讲消防回路本身的线缆选择；本篇讲非消防回路上的电气火灾监控怎么设。与<a href="muxiancao-jiedi-yaodian.html">母线槽接地要点</a>的分工：那篇讲 PE 连续性与接地电阻；本篇讲剩余电流这个"看不见的漏"如何被监测。与<a href="muxiancao-chajiexiang-duanluqi.html">插接箱断路器配置</a>的分工：那篇讲保护电器的整定；本篇讲监测类设备的点位。</p>
+
+  <h2>常见问题（FAQ）</h2>
+  <div class="qa"><b>Q1：母线槽很长，能否只在首端装一个探测器？</b><p>技术上能装，但误报率会很高。规范对封闭母线槽给的是"分支线路总开关下端口"，就是要求分段测量。若分支很少、干线极长，可考虑按段加装测温点，把温升异常作为补充判据。</p></div>
+  <div class="qa"><b>Q2：报警了要跳闸吗？</b><p>规范对电气火灾监控的定位是报警，不直接动作于切断。实际项目里通常在消防控制室确认后由人工分闸，或纳入消防联动逻辑。让它自动跳闸会带来大面积停电风险，不建议自行加设。</p></div>
+  <div class="qa"><b>Q3：既有母线槽项目能补装吗？</b><p>可以，但要注意两点：探测器需要穿芯式安装，母线槽需在接头或插接箱处预留空间；补装后必须实测自然漏流再定门槛，否则老线路绝缘水平下降，按 300mA 报会持续误报。</p></div>
+
+  <div class="cta-box">
+    <p class="cta-title">母线槽项目要配电气的火灾监控？找成套厂家</p>
+    <p>母线槽.cn 黄页收录母线槽与插接箱生产企业，可要求提供预留探测器安装位的插接箱方案，也可免费入驻。</p>
+    <a class="btn" href="../huangye.html#apply">进入企业黄页 / 免费入驻</a>
+  </div>
+
+  <div class="refs">
+    <strong>参考资料：</strong><br>
+    <a href="https://gf.cabr-fire.com/article-35135.htm" target="_blank" rel="noopener">GB 51348-2019《民用建筑电气设计标准》13.5 电气火灾监控系统设计（含条文说明）</a><br>
+    <a href="https://www.fire114.cn/index/article/detail?i=79202" target="_blank" rel="noopener">GB 50116-2013 与 GB 51348-2019 电气火灾监控相关条款对比表</a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>母线槽.cn</h3>
+      <p>专注母线槽行业的免费企业黄页平台，覆盖空气型、密集型、耐火、防水防潮、智能、照明母线槽的生产、经销、工程与设计咨询企业。</p>
+    </div>
+    <div>
+      <h3>站点导航</h3>
+      <a href="../index.html">首页</a>
+      <a href="../huangye.html">企业黄页</a>
+      <a href="../articles/母线槽是什么.html">母线槽百科</a>
+      <a href="../articles/母线槽厂家怎么选.html">厂家采购指南</a>
+      <a href="../articles/密集型母线槽规格型号.html">规格型号</a>
+      <a href="../articles/母线槽怎么安装.html">安装施工</a>
+    </div>
+    <div>
+      <h3>合作推广</h3>
+      <a href="https://172.lot-ml.com/ProductEn/Index/04a04744e3c8d9a6" target="_blank" rel="noopener">母线产品国际站 · 合作推广</a>
+      <a href="https://400.xn--fiqs8s/" target="_blank" rel="noopener">400.中国</a>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 母线槽.cn · 免费企业黄页 · 收录数据由管理员审核后自动同步</div>
+</footer>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "母线槽回路要不要做电气火灾监控？监测点与 300mA",
+  "description": "GB 51348 明确：配电回路为封闭母线槽时，宜在分支线路总开关下端口测量剩余电流。讲清必设场所、监测点、300mA 与测温报警值。",
+  "inLanguage": "zh-CN",
+  "author": {"@type": "Organization", "name": "母线槽.cn"},
+  "publisher": {"@type": "Organization", "name": "母线槽.cn"},
+  "datePublished": "2026-12-28",
+  "mainEntityOfPage": "https://xn--ubwp2bz56a.cn/articles/muxiancao-dianqi-huozai-jiankong.html",
+  "about": ["母线槽电气火灾监控", "剩余电流监测", "电气火灾监控 300mA", "封闭母线槽", "母线槽消防"]
+}
+</script>
+</body>
+</html>

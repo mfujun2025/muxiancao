@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>造纸厂母线槽怎么选？湿部、烘干部与碱回收的分区选型 - 母线槽.cn</title>
+<meta name="description" content="造纸厂同一车间里，湿部潮湿、烘干部高温带纸尘、碱回收区碱腐蚀。按 GB 51092 的分区环境特征做分区分级选型，附布置与清灰要点。">
+<meta name="keywords" content="造纸厂母线槽,纸厂配电,制浆车间母线槽,造纸机母线槽,造纸厂电气">
+<link rel="canonical" href="https://xn--ubwp2bz56a.cn/articles/zaozhichang-muxiancao-xuanxing.html">
+<meta property="og:type" content="article" />
+<meta property="og:title" content="造纸厂母线槽怎么选？湿部、烘干部与碱回收的分区选型" />
+<meta property="og:description" content="造纸厂同一车间里，湿部潮湿、烘干部高温带纸尘、碱回收区碱腐蚀。按 GB 51092 的分区环境特征做分区分级选型，附布置与清灰要点。" />
+<meta property="og:url" content="https://xn--ubwp2bz56a.cn/articles/zaozhichang-muxiancao-xuanxing.html" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B2540'/%3E%3Cpath d='M16 20h32v6H16zM16 32h32v6H16zM16 44h32v6H16z' fill='%23E87A1F'/%3E%3Ccircle cx='12' cy='23' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='52' cy='23' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='12' cy='35' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='52' cy='35' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='12' cy='47' r='3' fill='%23F2B25C'/%3E%3Ccircle cx='52' cy='47' r='3' fill='%23F2B25C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap">
+<style>
+:root{--ink:#0B2540;--navy:#123A5E;--steel:#EAF0F6;--line:#D6DFE9;--paper:#FFFFFF;--accent:#E87A1F;--text:#23303F;--muted:#5B6B7C}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--text);background:var(--paper);line-height:1.85;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.site-header{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;max-width:1120px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.15rem;letter-spacing:.5px}
+.brand svg{width:30px;height:30px}.brand .cn{color:#F2B25C;font-weight:700}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{padding:8px 12px;border-radius:8px;font-size:.95rem;color:#E8EEF6}
+.nav a:hover{background:rgba(255,255,255,.12)}
+.nav a.on{background:rgba(232,122,31,.18);color:#F7B06A}
+.nav .cta{background:var(--accent);color:#fff;font-weight:700}
+.nav .cta:hover{background:#D16A15}
+.article-wrap{max-width:820px;margin:0 auto;padding:40px 20px 60px}
+.crumb{font-size:.85rem;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--accent)}
+.article-wrap h1{font-size:1.85rem;color:var(--ink);font-weight:900;line-height:1.4;margin-bottom:14px}
+@media(min-width:860px){.article-wrap h1{font-size:2.2rem}}
+.meta-line{color:var(--muted);font-size:.85rem;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:26px}
+.article-wrap h2{font-size:1.3rem;color:var(--navy);font-weight:900;margin:34px 0 14px;padding-left:12px;border-left:4px solid var(--accent)}
+.article-wrap h3{font-size:1.1rem;color:var(--ink);font-weight:700;margin:20px 0 10px}
+.article-wrap p{margin-bottom:14px}
+.article-wrap ul{margin:0 0 16px 0;padding-left:0;list-style:none}
+.article-wrap li{position:relative;padding:5px 0 5px 26px;margin-bottom:4px}
+.article-wrap li::before{content:"";position:absolute;left:2px;top:14px;width:14px;height:14px;border-radius:4px;background:#FBE9D8}
+.article-wrap ol{margin:0 0 16px 0;padding-left:22px}
+.article-wrap ol li{position:static;padding:0;margin-bottom:6px;list-style:decimal}
+.article-wrap strong{color:var(--ink)}
+.article-wrap .qa{background:#F7FAFD;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.article-wrap .qa b{display:block;color:var(--ink);margin-bottom:6px}
+.article-wrap .refs{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);margin-top:36px;padding-top:16px}
+.article-wrap .refs a{color:var(--navy);word-break:break-all}
+.cta-box{margin-top:40px;background:linear-gradient(140deg,#0B2540,#123A5E);color:#fff;border-radius:14px;padding:26px 24px;text-align:center}
+.cta-box h2{font-size:1.25rem;font-weight:900;border-left:0;padding-left:0;margin:0 0 10px}
+.cta-box .cta-title{font-size:1.25rem;font-weight:900;margin:0 0 10px}
+.cta-box p{color:#BFD2E6;font-size:.93rem;margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:700;font-size:.98rem;background:var(--accent);color:#fff}
+.btn:hover{background:#D16A15}
+.table-wrap{overflow-x:auto;margin:20px 0}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left}
+th{background:var(--steel);font-weight:700;color:var(--ink)}
+tr:nth-child(even){background:#FAFCFD}
+.key-points{background:#F7FAFD;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:16px 20px;margin:0 0 28px 0}
+.key-points strong{display:block;font-size:.95rem;margin-bottom:8px}
+.key-points ul{margin:0;padding-left:20px}
+.key-points li{list-style:disc;padding:3px 0}
+.inline-cta{background:linear-gradient(135deg,#FFF4E6,#FFF8F0);border:1px solid #F0D9B8;border-radius:10px;padding:14px 18px;margin:20px 0}
+.inline-cta p{margin:0 0 8px;font-size:.95rem}
+.inline-cta a{font-weight:700;color:var(--accent)}
+.site-footer{background:var(--ink);color:#9DB2C8;font-size:.88rem}
+.footer-inner{max-width:1120px;margin:0 auto;padding:36px 20px;display:grid;grid-template-columns:1fr;gap:22px}
+@media(min-width:760px){.footer-inner{grid-template-columns:1.4fr 1fr 1fr}}
+.footer-inner h3{color:#fff;font-size:.95rem;margin-bottom:10px;font-weight:700}
+.footer-inner a{display:block;color:#9DB2C8;padding:3px 0}
+.footer-inner a:hover{color:#F7A25C}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding:16px 20px;text-align:center;color:#71879C}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#16304F"/><path d="M16 20h32v6H16zM16 32h32v6H16zM16 44h32v6H16z" fill="#E87A1F"/><circle cx="12" cy="23" r="3" fill="#F2B25C"/><circle cx="52" cy="23" r="3" fill="#F2B25C"/><circle cx="12" cy="35" r="3" fill="#F2B25C"/><circle cx="52" cy="35" r="3" fill="#F2B25C"/><circle cx="12" cy="47" r="3" fill="#F2B25C"/><circle cx="52" cy="47" r="3" fill="#F2B25C"/></svg>
+      <span>母线槽<span class="cn">.cn</span></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="../index.html">首页</a>
+      <a href="../huangye.html">企业黄页</a>
+      <a href="行业文章.html" class="on">行业文章</a>
+      <a class="cta" href="../huangye.html#apply">免费入驻</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <nav class="crumb"><a href="../index.html">首页</a> / <a href="行业文章.html">行业文章</a> / 应用场景</nav>
+  <h1>造纸厂母线槽怎么选？湿部、烘干部与碱回收的分区选型</h1>
+  <div class="meta-line">母线槽.cn 行业指南 · 2026 年发布 · 阅读约 11 分钟</div>
+
+  <p>造纸厂是"一个车间里藏着四种气候"的地方：造纸机湿部到处是水，烘干部又干又热还飘纸尘，碱回收车间有碱液飞溅，成品库则是干燥多尘。<strong>造纸厂母线槽</strong>的选型，核心不是"选一款最强的产品"，而是<strong>按区域分别定等级</strong>——用一款产品通吃全厂，不是浪费就是不够用。</p>
+
+  <div class="key-points"><strong>关键要点</strong><ul>
+    <li>GB 51092-2015 明确：不得将电气设备布置在物料、水、汽、火焰及化学药剂可能喷溅与滴漏的地方。</li>
+    <li>主要生产车间的电动机宜采用 IP45 至 IP55 防护等级的外壳；多尘与腐蚀严重场所的保护、启动设备应装在与场所隔离的房间内。</li>
+    <li>造纸机湿部、碱回收蒸煮工段底层以潮湿、碱腐蚀为主要特征；烘干部叠加高温与纸尘，部分区域属可燃粉尘/纤维环境。</li>
+    <li>烘干部等按可燃粉尘/纤维危险区域划分的位置，普通母线槽不得使用，需按防爆或粉尘环境要求选型。</li>
+    <li>检修电源之间的间距宜按 50m 设置，母线槽的插接点布置可与此对齐。</li>
+  </ul></div>
+
+  <h2>四种"气候"，一张对照表</h2>
+  <p>GB 51092-2015《制浆造纸厂设计规范》在条文说明里给出了各工段的主要环境特征，这是选型最直接的依据：</p>
+  <div class="table-wrap"><table>
+    <caption>制浆造纸主要工段的环境特征与对母线槽的要求</caption>
+    <thead><tr><th scope="col">区域</th><th scope="col">环境特征</th><th scope="col">对母线槽的要求</th></tr></thead>
+    <tbody>
+      <tr><td>备浆工段、造纸机湿部</td><td>潮湿</td><td>IP65 以上，外壳防腐，接头密封</td></tr>
+      <tr><td>填料溶解区</td><td>多尘</td><td>IP65，防积尘结构</td></tr>
+      <tr><td>胶料调制区</td><td>湿热</td><td>IP65，防凝露</td></tr>
+      <tr><td>矾土溶解区</td><td>酸腐蚀</td><td>不锈钢或耐腐蚀铝合金外壳</td></tr>
+      <tr><td>造纸机烘干部</td><td>高温、潮湿，部分区域属粉尘/纤维危险环境</td><td>耐温绝缘 + 按危险区域要求选型</td></tr>
+      <tr><td>复卷、切纸、选纸、包装</td><td>纸尘、纤维</td><td>IP54 以上，定期清灰</td></tr>
+      <tr><td>碱回收蒸煮工段底层</td><td>潮湿、碱腐蚀</td><td>316L 不锈钢外壳，接头镀镍/镀银</td></tr>
+      <tr><td>苛化工段</td><td>碱腐蚀、潮湿</td><td>同上，并做防腐涂层</td></tr>
+      <tr><td>石灰石粉碎间</td><td>多尘</td><td>IP65，防尘密封</td></tr>
+    </tbody>
+  </table></div>
+  <p>这张表的用法很实际：<strong>同一栋厂房里，湿部用 IP65 不锈钢，成品包装区用 IP54 喷涂钢板，两者差一个价格档</strong>。全厂统一按最高等级做，钱花在不需要的地方；统一按最低做，湿部两年就出事。</p>
+
+  <h2>为什么普通母线槽在湿部活不过三年</h2>
+  <p>三个原因叠加：</p>
+  <ul>
+    <li><strong>长期高湿</strong>：绝缘件吸潮，绝缘电阻逐年下降，梅雨季可能直接跳闸；</li>
+    <li><strong>纸浆与水的喷溅</strong>：纸浆含纤维与填料，溅到外壳上干结后形成吸水层，把外壳"泡"在潮气里；</li>
+    <li><strong>碱性与酸性介质</strong>：镀锌层在中性水汽下尚可，遇到碱液飞溅与酸性溶解区气体，腐蚀速度成倍上升。</li>
+  </ul>
+  <p>所以规范的态度很清楚：<strong>环境不适应就"搬走"，搬不走才"加强"</strong>。7.3.1 条要求电气设备与线路安装在操作和检修便捷处，当使用环境不能适应环境特征时，宜将电气设备集中安装在环境正常的单独房间内。</p>
+
+  <h2>分区分级选型</h2>
+  <div class="table-wrap"><table>
+    <caption>造纸厂三个典型区域的选型建议</caption>
+    <thead><tr><th scope="col">区域</th><th scope="col">产品类型</th><th scope="col">防护/材质</th><th scope="col">备注</th></tr></thead>
+    <tbody>
+      <tr><td>湿部、洗浆、碱回收</td><td>浇注型或高防护密集型</td><td>IP65~IP68，316L 或耐腐蚀铝合金</td><td>浇注体无缝隙，冲洗后不积水</td></tr>
+      <tr><td>烘干部、压光、复卷</td><td>密集型（耐温型）</td><td>IP54~IP65，绝缘 F 级及以上</td><td>先按危险区域划分确认能否用</td></tr>
+      <tr><td>成品库、包装、办公辅房</td><td>常规密集型</td><td>IP40~IP54，喷涂钢板或铝壳</td><td>按普通工业环境配置即可</td></tr>
+    </tbody>
+  </table></div>
+  <p>其中烘干部是最容易被误判的一段：它看起来"干"，实际既有蒸汽管道的辐射热，又有纸幅断裂时的纸尘。规范把造纸机烘干部标注为高温、潮湿，并按可燃粉尘/纤维环境划分区域。<strong>这些位置该不该用母线槽，先由工艺与安全专业定区域等级，再谈产品选型</strong>，不能由电气单方拍板。</p>
+
+  <h2>布置原则：能搬走就别硬扛</h2>
+  <ol>
+    <li><strong>不在喷溅与滴漏正下方</strong>：GB 51092 第 7.3.1 条是"不得"，属于禁止性要求；</li>
+    <li><strong>集中到电气房</strong>：多尘、腐蚀严重场所的保护与启动设备，装在与场所隔离的房间内；母线槽走电气房之间的通道，进车间后再分支；</li>
+    <li><strong>避开化学品区域</strong>：电缆桥架不应穿越有酸碱液体侵蚀的区域与露天堆场，母线槽同理；</li>
+    <li><strong>检修电源对齐 50m</strong>：规范建议检修电源间距按 50m 设置，母线槽插接点可与此对齐，减少后期加装；</li>
+    <li><strong>留出清灰通道</strong>：外壳上方与侧面留出可清扫的空间，积尘是纸厂母线槽最大的隐性杀手。</li>
+  </ol>
+
+  <h2>积尘与散热：一个被低估的降容因素</h2>
+  <p>母线槽靠外壳表面散热，外壳积一层纸尘，散热能力就下降一档。纸厂粉尘细、易吸潮，积尘后会结块，清理不及时就形成"保温层"。后果是温升超标、绝缘加速老化。</p>
+  <p>对策不复杂：<strong>把清灰写进点检表</strong>。每月一次压缩空气吹扫、每季度一次擦拭，比任何选型升级都有效。这一点在选型阶段就要考虑——外壳表面应光滑、无积尘凹槽，检修面朝通道一侧。</p>
+
+  <h2>五个落地细节</h2>
+  <ul>
+    <li><strong>接头处理</strong>：湿部与碱回收区的接头是薄弱点，要求接头镀镍（常见 ≥8μm）或镀银（≥5μm），并做二次密封；</li>
+    <li><strong>密封圈材质</strong>：普通橡胶在碱与高温下硬化，选氟橡胶；</li>
+    <li><strong>接地</strong>：不锈钢外壳的跨接要做专门处理，不能靠外壳搭接；</li>
+    <li><strong>绝缘等级</strong>：烘干部附近按 F 级（155℃）提，环境温度超过 40℃ 时温升限值需按标准修正；</li>
+    <li><strong>标识与清洗提示</strong>：在母线槽上标注禁止冲水，并写进车间的清洗与检修规程。</li>
+  </ul>
+
+  <p>与<a href="fangzhichang-muxiancao-xuanxing.html">纺织厂母线槽选型</a>的分工：那篇讲棉尘与纤维、相对湿度控制；本篇讲纸厂的湿部、碱腐蚀与纸尘。与<a href="shipinchang-muxiancao-xuanxing.html">食品厂母线槽选型</a>的分工：那篇讲高压热水冲洗与 IP69K；纸厂是持续潮湿加化学品，不靠高压射流。与<a href="muxiancao-fangfu.html">母线槽防腐</a>的分工：那篇讲表面处理工艺与腐蚀等级；本篇讲这些工艺落在纸厂哪个区域。</p>
+
+  <h2>常见问题（FAQ）</h2>
+  <div class="qa"><b>Q1：纸厂能不能全厂都用浇注型？</b><p>能用，但没必要。浇注型贵、重、散热不如密集型，在成品库、办公辅房这类干燥区用它是浪费。分区分级才是省钱又不掉链子的做法。</p></div>
+  <div class="qa"><b>Q2：烘干部到底能不能装母线槽？</b><p>先看区域划分。若按可燃粉尘/纤维危险环境划为相应区域，普通母线槽不能用，需要按该区域要求选择防爆或粉尘环境适用产品；若区域划分允许，也要按高温做绝缘与温升修正。这一步不能省。</p></div>
+  <div class="qa"><b>Q3：老纸厂改造，母线槽进车间怎么防潮？</b><p>三条：外壳提级到 IP65 以上、接头做二次密封、把母线槽尽量走到电气房之间的通道而不贴湿部设备。另外检查车间是否长期有冲洗水，若有，按冲洗区再做一次等级复核。</p></div>
+
+  <div class="cta-box">
+    <p class="cta-title">纸厂项目要分区分级选型？找做过制浆造纸的厂家</p>
+    <p>母线槽.cn 黄页收录母线槽生产企业，可按不锈钢外壳、IP68 浇注型与造纸行业案例筛选，也可免费入驻。</p>
+    <a class="btn" href="../huangye.html#apply">进入企业黄页 / 免费入驻</a>
+  </div>
+
+  <div class="refs">
+    <strong>参考资料：</strong><br>
+    <a href="http://m.jianbiaoku.com/webarbs/book/76677/1964972.shtml" target="_blank" rel="noopener">GB 51092-2015《制浆造纸厂设计规范》7.3 车间配电（布置禁令、电动机防护等级、检修电源间距）</a><br>
+    <a href="https://www.yuanlin8.com/guifan/jianzhu/b5e27aff95.html" target="_blank" rel="noopener">GB 51092-2015 条文说明：各工段环境特征表（湿部潮湿、烘干部高温潮湿、碱回收碱腐蚀）</a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>母线槽.cn</h3>
+      <p>专注母线槽行业的免费企业黄页平台，覆盖空气型、密集型、耐火、防水防潮、智能、照明母线槽的生产、经销、工程与设计咨询企业。</p>
+    </div>
+    <div>
+      <h3>站点导航</h3>
+      <a href="../index.html">首页</a>
+      <a href="../huangye.html">企业黄页</a>
+      <a href="../articles/母线槽是什么.html">母线槽百科</a>
+      <a href="../articles/母线槽厂家怎么选.html">厂家采购指南</a>
+      <a href="../articles/密集型母线槽规格型号.html">规格型号</a>
+      <a href="../articles/母线槽怎么安装.html">安装施工</a>
+    </div>
+    <div>
+      <h3>合作推广</h3>
+      <a href="https://172.lot-ml.com/ProductEn/Index/04a04744e3c8d9a6" target="_blank" rel="noopener">母线产品国际站 · 合作推广</a>
+      <a href="https://400.xn--fiqs8s/" target="_blank" rel="noopener">400.中国</a>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 母线槽.cn · 免费企业黄页 · 收录数据由管理员审核后自动同步</div>
+</footer>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "造纸厂母线槽怎么选？湿部、烘干部与碱回收的分区选型",
+  "description": "造纸厂同一车间里，湿部潮湿、烘干部高温带纸尘、碱回收区碱腐蚀。按 GB 51092 的分区环境特征做分区分级选型，附布置与清灰要点。",
+  "inLanguage": "zh-CN",
+  "author": {"@type": "Organization", "name": "母线槽.cn"},
+  "publisher": {"@type": "Organization", "name": "母线槽.cn"},
+  "datePublished": "2026-12-28",
+  "mainEntityOfPage": "https://xn--ubwp2bz56a.cn/articles/zaozhichang-muxiancao-xuanxing.html",
+  "about": ["造纸厂母线槽", "纸厂配电", "制浆车间母线槽", "造纸机母线槽", "造纸厂电气"]
+}
+</script>
+</body>
+</html>
